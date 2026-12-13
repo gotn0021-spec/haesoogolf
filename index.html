@@ -212,6 +212,12 @@ section[id]{scroll-margin-top:76px}
 .mobile-nav a{display:block;padding:11px 2px;color:rgba(255,255,255,.82);font-weight:600;font-size:15px;border-bottom:1px solid rgba(255,255,255,.07)}
 .mobile-nav a:last-child{border-bottom:0}
 @media (min-width:520px){.head-tel .num{display:inline}}
+@media (max-width:359px){
+  .brand span{display:none}
+  .brand b{font-size:16.5px}
+  .head-tel{padding:9px 11px}
+}
+
 @media (min-width:960px){
   .nav{display:flex}
   .menu-btn{display:none}
@@ -527,6 +533,22 @@ section[id]{scroll-margin-top:76px}
 .fmeta a{color:rgba(255,255,255,.72);border-bottom:1px solid rgba(255,255,255,.16)}
 .fmeta a:hover{color:var(--gold-soft)}
 .foot .copy{color:rgba(255,255,255,.3);font-size:11.5px;letter-spacing:.02em}
+/* ───────── 전자책 배너 ───────── */
+.eband{
+  position:relative;overflow:hidden;border-radius:20px;padding:26px 22px;color:#fff;
+  background:linear-gradient(125deg,#153F30 0%,#0B241B 72%);
+}
+.eband::before{
+  content:"";position:absolute;right:-70px;top:-80px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,rgba(201,161,90,.22),transparent 65%);
+}
+.eband-in{position:relative;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px}
+.eband-k{font-size:11px;font-weight:800;letter-spacing:.2em;color:var(--gold-soft);text-transform:uppercase}
+.eband h2{margin-top:10px;font-size:clamp(20px,2.7vw,27px);letter-spacing:-.03em}
+.eband p{margin-top:10px;max-width:52ch;font-size:13.5px;line-height:1.75;color:rgba(255,255,255,.74)}
+.eband .btn{flex:0 0 auto}
+@media (min-width:900px){.eband{padding:34px 38px}}
+
 @media print{.site-head,.contact,.hero-photo{display:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
 </style>
@@ -543,6 +565,7 @@ section[id]{scroll-margin-top:76px}
       <a href="#profile">프로 소개</a>
       <a href="#place">레슨 거점</a>
       <a href="#price">프로그램·가격</a>
+      <a href="ebook/">전자책</a>
       <a href="#faq">자주 묻는 질문</a>
     </nav>
     <div class="head-cta">
@@ -561,6 +584,7 @@ section[id]{scroll-margin-top:76px}
       <a href="#profile">프로 소개</a>
       <a href="#place">레슨 거점</a>
       <a href="#price">프로그램·가격</a>
+      <a href="ebook/">전자책</a>
       <a href="#faq">자주 묻는 질문</a>
       <a href="#contact">상담·문의</a>
     </nav>
@@ -823,10 +847,31 @@ section[id]{scroll-margin-top:76px}
     </div>
   </section>
 
+  <!-- ── 전자책 ── -->
+  <section class="section section--cream" id="ebook">
+    <div class="wrap">
+      <div class="eband">
+        <div class="eband-in">
+          <div>
+            <p class="eband-k">05 — 전자책</p>
+            <h2>레슨 노트를, 필요한 장만 한 권씩</h2>
+            <p>
+              35년 레슨 순서 그대로 쓴 『해수스윙 완성 노트 2판』을 주제별 낱권 9권으로 나눴습니다.
+              A5 PDF, 한 권 3,000원부터. 표지와 본문 세 쪽을 먼저 보실 수 있습니다.
+            </p>
+          </div>
+          <a class="btn btn-gold" href="ebook/">낱권 9권 보기
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ── FAQ ── -->
   <section class="section section--white" id="faq">
     <div class="wrap">
-      <p class="label">05 — 자주 묻는 질문</p>
+      <p class="label">06 — 자주 묻는 질문</p>
       <h2 class="h2">문의 전에 많이 받는 질문</h2>
       <div class="faq">
         <details open>
