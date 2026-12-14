@@ -3,3 +3,6 @@ Allow: /
 Disallow: /note/
 
 Sitemap: https://gotn0021-spec.github.io/haesoogolf/sitemap.xml
+
+User-agent: *
+Disallow: /note/
