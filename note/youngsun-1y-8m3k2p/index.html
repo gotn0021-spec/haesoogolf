@@ -22,7 +22,12 @@
 .shot{margin:0 0 26px}
 .shot:last-child{margin-bottom:0}
 .shot figcaption{font-size:15.5px;font-weight:800;color:var(--soft);margin:0 0 9px}
-.shot figcaption em{font-style:normal;font-weight:600;font-size:13.5px;color:var(--muted);margin-left:6px}
+.shot figcaption em{display:block;font-style:normal;font-weight:600;font-size:13px;color:var(--muted);margin-top:2px}
+.fwrapx{position:relative}
+.fwrapx .edge{position:absolute;top:0;right:0;bottom:0;width:34px;pointer-events:none;border-radius:0 12px 12px 0;
+  background:linear-gradient(to right,rgba(15,23,18,0),rgba(15,23,18,.92))}
+.swipe{display:inline-block;font-size:12.5px;font-weight:700;color:var(--muted);background:rgba(125,135,126,.12);
+  border-radius:20px;padding:7px 12px}
 .scroller{display:block;border-radius:12px;background:#0f1712;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;
   box-shadow:0 10px 22px -20px rgba(15,23,18,.8)}
 .scroller img{display:block;width:1120px;max-width:none;height:auto}
@@ -53,17 +58,17 @@
 구간마다 얼마나 벗어나는지 나란히 놓은 그림입니다. 옆으로 밀어서 보시고, 그림을 누르면 원본 크기로 열립니다.</p>
 
 <figure class="shot"><figcaption>정면 (Face-On) 7컷<em>무게중심 좌우 이동 · 어깨선 기울기 · 무릎 굽힘</em></figcaption>
-<a class="scroller" href="frames-front.jpg" target="_blank" rel="noopener"><img src="frames-front.jpg"
-  alt="문영선 님 정면 스윙 7컷 프레임 기준선 분석" width="2200" height="910" loading="lazy"></a>
-<div class="btns"><a class="zoom" href="frames-front.jpg" target="_blank" rel="noopener">정면 원본 크게 보기 ↗</a></div>
+<div class="fwrapx"><a class="scroller" href="frames-front.jpg" target="_blank" rel="noopener"><img src="frames-front.jpg"
+  alt="문영선 님 정면 스윙 7컷 프레임 기준선 분석" width="2200" height="910" loading="lazy"></a><span class="edge"></span></div>
+<div class="btns"><span class="swipe">◀ ▶ 옆으로 밀면 7컷이 모두 보입니다</span><a class="zoom" href="frames-front.jpg" target="_blank" rel="noopener">정면 원본 크게 보기 ↗</a></div>
 <details class="ftable"><summary>프레임별 수치 표로 보기</summary>
 <div class="fwrap"><table class="ft"><thead><tr><th>구간</th><th>머리(귀) 좌우</th><th>머리 상하</th><th>골반 좌우</th><th>골반 상하</th><th>어깨선 기울기</th><th>좌·우 무릎 굽힘</th></tr></thead><tbody><tr><td>어드레스 3.30s</td><td>0.0</td><td>0.0</td><td>–</td><td>–</td><td>+12°</td><td>13/5°</td></tr><tr><td>테이크백 3.60s</td><td>-1.2</td><td>+5.8</td><td>-2.3</td><td>-2.1</td><td>+3°</td><td>2/0°</td></tr><tr><td>백스윙 탑 4.20s</td><td>-12.8</td><td>+6.8</td><td>-6.8</td><td>+6.1</td><td>+0°</td><td>8/1°</td></tr><tr><td>다운스윙 4.60s</td><td>-6.1</td><td>0.0</td><td>+6.1</td><td>+1.9</td><td>+8°</td><td>12/1°</td></tr><tr><td>임팩트 4.70s</td><td>-4.6</td><td>-4.1</td><td>+9.9</td><td>+1.6</td><td>+11°</td><td>11/23°</td></tr><tr><td>팔로스루 5.00s</td><td>+11.8</td><td>-16.1</td><td>+14.3</td><td>-1.7</td><td>+38°</td><td>1/40°</td></tr><tr><td>피니시 5.34s</td><td>+16.0</td><td>-22.2</td><td>+17.6</td><td>-3.8</td><td>+15°</td><td>12/30°</td></tr></tbody></table></div><p class="fnote">※ 픽셀→cm 환산 0.336cm/px(신장 169cm 기준). 2D 영상이라 회전·기울기 방향은 간접 추정입니다.</p>
 </details></figure>
 
 <figure class="shot"><figcaption>측면 (다운더라인 계열) 7컷<em>척추각 · 고개 들림 · 오른무릎 굽힘</em></figcaption>
-<a class="scroller" href="frames-side.jpg" target="_blank" rel="noopener"><img src="frames-side.jpg"
-  alt="문영선 님 측면 스윙 7컷 프레임 기준선 분석" width="2200" height="908" loading="lazy"></a>
-<div class="btns"><a class="zoom" href="frames-side.jpg" target="_blank" rel="noopener">측면 원본 크게 보기 ↗</a></div>
+<div class="fwrapx"><a class="scroller" href="frames-side.jpg" target="_blank" rel="noopener"><img src="frames-side.jpg"
+  alt="문영선 님 측면 스윙 7컷 프레임 기준선 분석" width="2200" height="908" loading="lazy"></a><span class="edge"></span></div>
+<div class="btns"><span class="swipe">◀ ▶ 옆으로 밀면 7컷이 모두 보입니다</span><a class="zoom" href="frames-side.jpg" target="_blank" rel="noopener">측면 원본 크게 보기 ↗</a></div>
 <details class="ftable"><summary>프레임별 수치 표로 보기</summary>
 <div class="fwrap"><table class="ft"><thead><tr><th>구간</th><th>머리(귀) 상하</th><th>코 상하</th><th>골반 좌우</th><th>골반 상하</th><th>척추 전경각</th><th>오른무릎 굽힘</th></tr></thead><tbody><tr><td>어드레스 3.41s</td><td>0.0</td><td>0.0</td><td>–</td><td>–</td><td>25°</td><td>27°</td></tr><tr><td>테이크백 3.67s</td><td>+0.3</td><td>-0.8</td><td>+1.4</td><td>-2.9</td><td>27°</td><td>18°</td></tr><tr><td>백스윙 탑 4.21s</td><td>-4.8</td><td>-13.7</td><td>+2.1</td><td>-4.0</td><td>24°</td><td>10°</td></tr><tr><td>다운스윙 4.44s</td><td>-3.2</td><td>-2.7</td><td>+4.7</td><td>-3.1</td><td>18°</td><td>31°</td></tr><tr><td>임팩트 4.54s</td><td>-6.5</td><td>-7.9</td><td>+5.1</td><td>-3.6</td><td>17°</td><td>18°</td></tr><tr><td>팔로스루 4.74s</td><td>-17.9</td><td>-25.7</td><td>+8.9</td><td>-4.6</td><td>16°</td><td>2°</td></tr><tr><td>피니시 5.21s</td><td>-25.1</td><td>-33.0</td><td>+10.0</td><td>-8.3</td><td>7°</td><td>4°</td></tr></tbody></table></div><p class="fnote">※ 픽셀→cm 환산 0.397cm/px(신장 169cm 기준). 척추 전경각은 어드레스 기준 대비 굽힘 변화입니다.</p>
 </details></figure>
