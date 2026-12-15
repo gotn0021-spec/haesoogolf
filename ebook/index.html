@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>해수스윙 낱권 전자책 9권 | 해수골프스쿨 · 한해수 프로</title>
-<meta name="description" content="『가장 편안하고 쉬운 골프 — 해수스윙 완성 노트 2판』을 주제별 낱권 9권으로 나눴습니다. 스윙은 공 뒤에서 시작된다부터 필드·멘탈·연습 로드맵까지, A5 PDF 12~27쪽, 한 권 3,000원부터. 표지와 본문 미리보기, 구매 문의 안내.">
+<meta name="description" content="『가장 편안하고 쉬운 골프 — 해수스윙 완성 노트 2판』27장 157쪽 완성판은 유페이퍼에서 19,900원에 바로 구매, 영문판은 검로드에서. 낱권 9권은 A5 PDF 3,000원부터 미리보기와 구매 문의.">
 <meta name="keywords" content="골프 전자책, 골프 PDF, 해수스윙, 해수골프스쿨, 골프 레슨 책, 골프 스윙 책, 골프 어드레스, 골프 그립, 골프 연습법">
 <meta name="author" content="한해수">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -14,7 +14,7 @@
 <meta property="og:url" content="https://gotn0021-spec.github.io/haesoogolf/ebook/">
 <meta property="og:site_name" content="해수골프스쿨">
 <meta property="og:title" content="해수스윙 낱권 전자책 9권 | 해수골프스쿨">
-<meta property="og:description" content="27장의 레슨 노트를 필요한 장만 한 권씩. A5 PDF 9권, 한 권 3,000원부터. 표지와 본문 미리보기.">
+<meta property="og:description" content="완성판 27장 157쪽 19,900원 유페이퍼 바로 구매 · 영문판 검로드 · 낱권 9권 3,000원부터 미리보기.">
 <meta property="og:image" content="https://gotn0021-spec.github.io/haesoogolf/assets/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -263,6 +263,25 @@ section[id]{scroll-margin-top:76px}
   .fullcard .price{border-top:0;border-left:1px solid rgba(255,255,255,.13);padding-top:0;padding-left:30px;text-align:center}
   .fullcard .soon{margin-top:12px}
 }
+.fullcard .price .buy{display:flex;width:100%;margin-top:14px;padding:12px 18px;font-size:14px}
+.fullcard .buy-note{display:block;margin-top:9px;font-size:11px;line-height:1.6;color:rgba(255,255,255,.5)}
+.fullcard .buy-note a{color:var(--gold-soft);border-bottom:1px solid rgba(226,197,139,.45)}
+
+/* ───────── 영문판 ───────── */
+.en-grid{display:grid;gap:12px;margin-top:28px}
+.en-card{
+  display:flex;align-items:center;justify-content:space-between;gap:14px;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px 17px;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.en-card:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:#E0D6C0}
+.en-card b{display:block;font-size:15px;line-height:1.45;color:var(--green-900)}
+.en-card span{display:block;margin-top:3px;font-size:11.5px;line-height:1.6;color:#87907F}
+.en-price{flex:0 0 auto;font-size:17px;font-weight:800;letter-spacing:-.02em;color:var(--green-900)}
+.en-card--full{border-color:#DCCBA8;background:#FFFDF8}
+.en-cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:24px}
+.en-cta .sub{margin-top:0;font-size:12.5px;color:#8C8474}
+@media (min-width:760px){.en-grid{grid-template-columns:1fr 1fr;gap:16px}}
 
 /* ───────── 낱권 목록 ───────── */
 .vol-grid{display:grid;gap:14px;margin-top:30px}
@@ -471,11 +490,12 @@ section[id]{scroll-margin-top:76px}
         </ul>
         <p class="sub" style="margin-top:10px;font-size:13px">※ 책에 실린 유튜브 영상은 참고용으로, 영상의 설명이 책의 내용과 조금 다를 수 있습니다.</p>
         <div class="cta-row">
-          <a class="btn btn-gold" href="#volumes">
+          <a class="btn btn-gold" href="https://haesugolf.upaper.kr/content/1235013" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg>
-            낱권 9권 보기
+            완성판 19,900원 바로 구매
           </a>
-          <a class="btn btn-line" href="#order">구매 문의</a>
+          <a class="btn btn-line" href="#volumes">낱권 9권 보기</a>
+          <a class="btn btn-line" href="#english">English Edition</a>
         </div>
       </div>
       <div class="hero-shelf" aria-hidden="true">
@@ -519,14 +539,64 @@ section[id]{scroll-margin-top:76px}
           <div class="price">
             <b>19,900<i>원</i></b>
             <span>27장 · 157쪽 · A5 PDF</span>
-            <span class="soon">크몽에 곧 오픈</span>
+            <a class="btn btn-gold buy" href="https://haesugolf.upaper.kr/content/1235013" target="_blank" rel="noopener">유페이퍼에서 바로 구매</a>
+            <span class="buy-note">카드 결제 후 PDF 바로 다운로드 · <a href="https://haesugolf.upaper.kr" target="_blank" rel="noopener">유페이퍼 상점</a></span>
           </div>
         </div>
       </div>
       <p class="note" style="margin-top:14px;font-size:12.5px;color:#8C8474;line-height:1.75">
         완성판과 2~3권을 묶은 묶음 4종(11,000~14,000원)은 크몽·탈잉에 등록을 준비하고 있습니다.
         등록되면 이 페이지에서 바로 안내드리겠습니다.
+        지금 바로 결제되는 것은 <b>유페이퍼 완성판(19,900원)</b>과 <a href="#english" style="border-bottom:1px solid #D8C9A8;font-weight:700">검로드 영문판</a>입니다.
       </p>
+    </div>
+  </section>
+
+  <!-- ── 영문판 ── -->
+  <section class="section section--white" id="english">
+    <div class="wrap">
+      <p class="label">English Edition</p>
+      <h2 class="h2">영문판 — The Most Comfortable, Easiest Golf Swing</h2>
+      <p class="sub">
+        27장 전체를 영어로 옮긴 판입니다. 검로드(Gumroad)에서 카드로 결제하면 PDF·EPUB를 바로 내려받으실 수 있습니다.
+        합본 한 권과 3권 낱권 중에서 고르시면 됩니다.
+      </p>
+
+      <div class="en-grid">
+        <a class="en-card en-card--full" href="https://haesugolf.gumroad.com/l/haesu-swing-complete" target="_blank" rel="noopener">
+          <div>
+            <b>Complete Edition</b>
+            <span>27 chapters · 180 pages · PDF + EPUB</span>
+          </div>
+          <p class="en-price">$19.99</p>
+        </a>
+        <a class="en-card" href="https://haesugolf.gumroad.com/l/haesu-swing-vol1" target="_blank" rel="noopener">
+          <div>
+            <b>Vol. 1 — Setup &amp; Grip</b>
+            <span>어드레스와 그립 · 전반부</span>
+          </div>
+          <p class="en-price">$7.99</p>
+        </a>
+        <a class="en-card" href="https://haesugolf.gumroad.com/l/haesu-swing-vol2" target="_blank" rel="noopener">
+          <div>
+            <b>Vol. 2 — The Swing Engine</b>
+            <span>테이크백에서 피니시까지</span>
+          </div>
+          <p class="en-price">$7.99</p>
+        </a>
+        <a class="en-card" href="https://haesugolf.gumroad.com/l/haesu-swing-vol3" target="_blank" rel="noopener">
+          <div>
+            <b>Vol. 3 — Shot Fixes &amp; 100-Day Plan</b>
+            <span>구질 교정과 100일 연습 로드맵</span>
+          </div>
+          <p class="en-price">$9.99</p>
+        </a>
+      </div>
+
+      <div class="en-cta">
+        <a class="btn btn-gold" href="https://haesugolf.gumroad.com" target="_blank" rel="noopener">검로드 스토어 열기</a>
+        <p class="sub">표시 가격은 미국 달러이며, 결제 화면에서 원화로 환산되어 표시됩니다.</p>
+      </div>
     </div>
   </section>
 
@@ -716,7 +786,8 @@ section[id]{scroll-margin-top:76px}
 
       <p class="sum">
         <b>낱권 합계 33,000원.</b>
-        순서대로 다 세우실 분은 완성판(27장·157쪽·19,900원)이 가장 경제적입니다 — 크몽에 곧 오픈합니다.
+        순서대로 다 세우실 분은 완성판(27장·157쪽·19,900원)이 가장 경제적입니다 —
+        <a href="https://haesugolf.upaper.kr/content/1235013" target="_blank" rel="noopener" style="border-bottom:1px solid #D8C9A8;font-weight:800">유페이퍼에서 바로 구매</a>하실 수 있습니다.
       </p>
     </div>
   </section>
@@ -728,13 +799,12 @@ section[id]{scroll-margin-top:76px}
       <p class="label">구매 · 문의</p>
       <h2>낱권은 문의로 받습니다</h2>
       <p class="sub">
-        아직 홈페이지에 온라인 결제를 붙이지 않았습니다.
-        사고 싶은 권의 번호와 제목을 알려 주시면, 결제와 파일 전달 방법을 바로 안내드립니다.
+        완성판(19,900원)은 <a href="https://haesugolf.upaper.kr/content/1235013" target="_blank" rel="noopener" style="border-bottom:1px solid #D8C9A8;font-weight:700">유페이퍼에서 카드로 바로 결제</a>하실 수 있습니다.
+        낱권 9권은 아직 홈페이지에 결제를 붙이지 않아, 사고 싶은 권의 번호와 제목을 알려 주시면 결제와 파일 전달 방법을 바로 안내드립니다.
       </p>
 
       <div class="order-steps">
-        <div class="step"><span class="n">1</span><p>아래에서 <b>권 번호와 제목</b>을 정하십시오. 예: “3권 테이크백과 백스윙 탑”.</p></div>
-        <div class="step"><span class="n">2</span><p>전화·문자 <b>010-6590-0512</b> 또는 <b>카카오톡 1:1 문의</b>로 알려 주십시오.</p></div>
+        <div class="step"><span class="n">1</span><p>아래에서 <b>권 번호와 제목</b>을 정하십시오. 예: “3권 테이크백과 백스윙 탑”.</p></div>        <div class="step"><span class="n">2</span><p>전화·문자 <b>010-6590-0512</b> 또는 <b>카카오톡 1:1 문의</b>로 알려 주십시오.</p></div>
         <div class="step"><span class="n">3</span><p>결제와 <b>PDF 파일 전달</b> 방법을 안내드립니다.</p></div>
         <div class="step"><span class="n">4</span><p>결제 전에 <a href="#refund" style="border-bottom:1px solid #D8C9A8;font-weight:700">환불 · 청약철회 기준</a>을 꼭 확인하십시오.</p></div>
       </div>
@@ -745,6 +815,10 @@ section[id]{scroll-margin-top:76px}
       <p class="tel-alt">대표번호 0507-1464-0512 · 매일 06:00 – 22:00</p>
 
       <div class="link-row">
+        <a class="link-chip" href="https://haesugolf.upaper.kr/content/1235013" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5V5.5Z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"/></svg>
+          완성판 유페이퍼 구매
+        </a>
         <a class="link-chip" href="https://open.kakao.com/o/sSvxP37b" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.6 9.6 0 0 1-3.6-.7L3 21l1.4-4.4A8.1 8.1 0 0 1 3 11.5 8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5Z"/></svg>
           카카오톡 1:1 문의
@@ -800,7 +874,7 @@ section[id]{scroll-margin-top:76px}
         </details>
         <details>
           <summary><span class="q">Q</span>구매는 어떻게 하나요?<span class="plus" aria-hidden="true"></span></summary>
-          <p class="a">온라인 결제가 아직 없어서 <a href="#order" style="border-bottom:1px solid #D8C9A8">구매 문의</a>로 받습니다. 권 번호와 제목을 전화·문자·카카오톡으로 알려 주시면 결제와 파일 전달 방법을 안내드립니다.</p>
+          <p class="a">완성판(27장·157쪽·19,900원)은 <a href="https://haesugolf.upaper.kr/content/1235013" target="_blank" rel="noopener" style="border-bottom:1px solid #D8C9A8;font-weight:700">유페이퍼에서 바로 결제</a>하고 PDF를 내려받으시면 됩니다. 낱권 9권은 온라인 결제가 아직 없어서 <a href="#order" style="border-bottom:1px solid #D8C9A8">구매 문의</a>로 받습니다. 권 번호와 제목을 전화·문자·카카오톡으로 알려 주시면 결제와 파일 전달 방법을 안내드립니다.</p>
         </details>
       </div>
     </div>
@@ -829,7 +903,7 @@ section[id]{scroll-margin-top:76px}
           <p class="a">
             결제하시고 <b>PDF를 받으시기 전까지는 전액 환불</b>해 드립니다.
             파일을 받으신 뒤에는 디지털콘텐츠라 단순 변심에 의한 청약철회가 제한됩니다.
-            크몽에서 파는 완성판(19,900원)과 묶음 상품도 같은 기준입니다.
+            유페이퍼에서 파는 완성판(19,900원)과, 앞으로 크몽·탈잉에 올릴 묶음 상품도 같은 기준입니다.
           </p>
         </details>
         <details>
