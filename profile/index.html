@@ -357,6 +357,62 @@ section[id],nav[id]{scroll-margin-top:70px}
 }
 .sig-note b{color:#fff;font-weight:700}
 
+/* ───────── 7 laws · 해수골프의 마음에 새기는 말 ───────── */
+.laws{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(180deg,#06170F 0%,#0A241B 46%,#071B14 100%);
+  border-top:1px solid rgba(201,161,90,.32);
+}
+.laws::before{
+  content:"";position:absolute;left:-150px;bottom:-170px;width:480px;height:480px;border-radius:50%;
+  background:radial-gradient(circle,rgba(201,161,90,.14),transparent 62%);pointer-events:none;
+}
+.laws .wrap{position:relative;z-index:1}
+.laws .label{color:var(--gold-soft)}
+.laws .label::after{background:rgba(201,161,90,.5)}
+.laws .h2{color:#fff}
+.laws .h2 em{font-style:normal;color:var(--gold-soft)}
+.motto{
+  position:relative;margin:24px 0 0;padding:26px 20px 22px;border-radius:20px;overflow:hidden;max-width:920px;
+  background:linear-gradient(135deg,rgba(201,161,90,.17) 0%,rgba(255,255,255,.045) 52%,rgba(255,255,255,.02) 100%);
+  border:1px solid rgba(201,161,90,.42);
+}
+.motto::before{
+  content:"\201C";position:absolute;left:16px;top:-10px;font-family:Georgia,"Times New Roman",serif;
+  font-size:104px;line-height:1;font-weight:700;color:rgba(201,161,90,.32);pointer-events:none;
+}
+.motto-lead{position:relative;font-size:clamp(19px,2.5vw,28px);font-weight:800;line-height:1.5;letter-spacing:-.03em;color:#fff}
+.motto-lead em{font-style:normal;color:var(--gold-soft)}
+.motto-one{
+  display:inline-flex;align-items:center;gap:8px;position:relative;margin-top:14px;padding:7px 13px;border-radius:999px;
+  border:1px solid rgba(201,161,90,.5);background:rgba(201,161,90,.12);
+  font-size:12.5px;font-weight:800;letter-spacing:-.01em;color:var(--gold-soft);line-height:1.5;
+}
+.motto-one::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold);flex:0 0 auto}
+.motto-why{position:relative;margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.13);font-size:13.5px;line-height:1.82;color:rgba(255,255,255,.74)}
+.motto-why b{color:#fff;font-weight:700}
+.laws-kicker{margin-top:34px;font-size:14.5px;font-weight:800;letter-spacing:-.01em;color:var(--gold-soft);line-height:1.6}
+.laws-list{margin-top:12px;max-width:920px;border-top:1px solid rgba(201,161,90,.36)}
+.laws-list li{
+  display:grid;grid-template-columns:38px 1fr;column-gap:10px;align-items:start;
+  padding:15px 0;border-bottom:1px solid rgba(255,255,255,.1);
+}
+.laws-list .no{grid-row:1 / span 2;font-size:15px;font-weight:800;letter-spacing:.04em;color:var(--gold);line-height:1.5;padding-top:1px}
+.laws-list .key{font-size:15px;font-weight:800;letter-spacing:-.01em;color:#fff;line-height:1.45}
+.laws-list .key::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--gold);margin-right:8px;vertical-align:middle;transform:translateY(-2px)}
+.laws-list p{grid-column:2;margin-top:4px;font-size:14px;line-height:1.78;letter-spacing:-.01em;color:rgba(255,255,255,.82)}
+.laws-sign{margin-top:16px;font-size:12.5px;font-weight:600;letter-spacing:.1em;color:rgba(255,255,255,.55)}
+@media (min-width:820px){
+  .motto{margin-top:30px;padding:36px 44px 30px}
+  .motto-why{font-size:14.5px}
+  .laws-kicker{font-size:15.5px}
+  .laws-list li{grid-template-columns:56px 1fr;column-gap:14px;padding:18px 4px}
+  .laws-list .no{font-size:19px;letter-spacing:.02em}
+  .laws-list .key{font-size:17px}
+  .laws-list p{font-size:15px;margin-top:5px}
+  .laws-sign{font-size:13px}
+}
+
 .promise{margin-top:14px;background:#FFFDF7;border:1px solid #EADFC2;border-left:4px solid var(--gold);border-radius:14px;padding:16px 18px;max-width:800px}
 .promise-k{font-size:11.5px;font-weight:800;letter-spacing:.14em;color:#8C7138}
 .promise-q{margin-top:6px;font-size:14.5px;font-weight:700;line-height:1.7;color:var(--green-900)}
@@ -550,7 +606,7 @@ section[id],nav[id]{scroll-margin-top:70px}
 <header class="site-head">
   <div class="wrap head-in">
     <a class="brand" href="../" aria-label="해수골프스쿨 홈페이지로">
-      <i aria-hidden="true"></i><b>HAE-SOO</b><span>GOLF SCHOOL</span>
+      <i aria-hidden="true"></i><b>HAESU</b><span>GOLF SCHOOL</span>
     </a>
     <div class="head-cta">
       <a class="head-tel" href="tel:01065900512">
@@ -734,6 +790,64 @@ section[id],nav[id]{scroll-margin-top:70px}
       <p class="sig-note">
         <b>해수골프스쿨만의 특별함.</b> 레슨이 끝난 자리에서 말로만 끝내지 않고, 회원님이 집과 연습장에서 언제든 꺼내 볼 수 있는 진단·처방전으로 남겨 드립니다.
       </p>
+    </div>
+  </section>
+
+  <!-- ── 7 LAWS: 해수골프의 마음에 새기는 말 ── -->
+  <section class="section laws" id="laws" aria-label="해수골프의 마음에 새기는 말 — 7가지 법칙">
+    <div class="wrap">
+      <p class="label">The 7 Laws — 해수골프의 마음에 새기는 말</p>
+      <h2 class="h2">해수골프의 <em>마음에 새기는 말</em></h2>
+
+      <figure class="motto">
+        <p class="motto-lead">“생각한 대로 움직이고, 움직인 대로 느껴지는 해수골프.<br>느낀 대로 결과가 좋게 나옵니다.”</p>
+        <p class="motto-one">생각과 행동과 느낌이 일치하는 해수골프스쿨</p>
+        <figcaption class="motto-why">
+          사람은 생각한 대로 행동하지 못합니다. 골프도 좋은 생각은 많이 하는데 그 자세를 만들지 못하죠.
+          몸을 움직였을 때는 느낌이 있는데, 스윙을 찍어 보면 실제 자세와 느낌은 완전히 다릅니다.
+          <b>초보자일수록 생각·행동·느낌이 따로 놀고, 수준급으로 갈수록 셋이 하나가 됩니다.</b>
+        </figcaption>
+      </figure>
+
+      <p class="laws-kicker">한해수 프로가 말하는 레슨의 바탕 — 법칙이고 진리입니다.</p>
+      <ol class="laws-list">
+        <li>
+          <span class="no">01</span>
+          <b class="key">생각</b>
+          <p>생각은 골프 법칙을 알고 있어야 하고</p>
+        </li>
+        <li>
+          <span class="no">02</span>
+          <b class="key">방법</b>
+          <p>방법은 다양하게 알고 적용할 줄 알아야 하고</p>
+        </li>
+        <li>
+          <span class="no">03</span>
+          <b class="key">마음가짐</b>
+          <p>마음가짐은 겸손하게 낮추고 이성이 감정을 컨트롤할 줄 알아야 하고</p>
+        </li>
+        <li>
+          <span class="no">04</span>
+          <b class="key">몸</b>
+          <p>몸의 기능을 이해하고 인정하고 습관화될 때까지 노력하며 기다릴 줄 알아야 하고</p>
+        </li>
+        <li>
+          <span class="no">05</span>
+          <b class="key">배움</b>
+          <p>골프에서 배움은 눈으로 보고 흉내 내며 습득하는 것이 가장 빠르고 흡수력이 좋다</p>
+        </li>
+        <li>
+          <span class="no">06</span>
+          <b class="key">경험</b>
+          <p>필드에서 경험할 수 있는 다양한 경험들을 직접 체험해 습득할 수 있어야 한다</p>
+        </li>
+        <li>
+          <span class="no">07</span>
+          <b class="key">확률</b>
+          <p>골프는 확률 게임이며 100% 된 것이 없는 것을 인정하고 실수했음에도 무난하게 게임할 수 있는 결과가 나온 것이 실력이라는 것을 알아야 한다</p>
+        </li>
+      </ol>
+      <p class="laws-sign">— 한해수 · 해수골프스쿨</p>
     </div>
   </section>
 
@@ -1000,7 +1114,7 @@ section[id],nav[id]{scroll-margin-top:70px}
   <div class="wrap foot-in">
     <div class="foot-top">
       <div>
-        <p class="fbrand"><b>HAE-SOO</b><span>GOLF SCHOOL</span></p>
+        <p class="fbrand"><b>HAESU</b><span>GOLF SCHOOL</span></p>
         <p class="ftag">1:1 골프 레슨 · 분당 · 판교 · 서현</p>
       </div>
       <p class="copy">© 2026 해수골프스쿨. All rights reserved.</p>
