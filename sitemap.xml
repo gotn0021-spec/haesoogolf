@@ -72,4 +72,16 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://gotn0021-spec.github.io/haesoogolf/privacy/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://gotn0021-spec.github.io/haesoogolf/terms/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
 </urlset>
