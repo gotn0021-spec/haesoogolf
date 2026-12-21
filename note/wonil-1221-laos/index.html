@@ -66,6 +66,28 @@
 .fb p:last-child{margin-bottom:0}
 .fb b{color:var(--gold);font-weight:800}
 .foot{margin:26px 4px 0;font-size:13.5px;color:var(--muted);line-height:1.9;text-align:center}
+/* ---- ②-1 어프로치 거리 맞추기 ---- */
+.dist{margin-top:20px;padding:18px 16px 16px;border-radius:16px;background:rgba(42,122,94,.07);border:1px solid var(--line)}
+.dist h3{font-size:23px;font-weight:800;color:var(--green);margin:0 0 4px;letter-spacing:-.02em;line-height:1.3}
+.dist .dsub{margin:0 0 12px;font-size:17.5px;font-weight:700;color:var(--gold);line-height:1.5;letter-spacing:-.01em}
+.dist p.dt{margin:0 0 11px;font-size:19.5px;font-weight:600;line-height:1.66;letter-spacing:-.02em;color:var(--ink)}
+.dist p.dt:last-of-type{margin-bottom:0}
+.dist p.dt b{font-weight:800;color:var(--gold)}
+.dgrid{display:grid;gap:9px;margin:13px 0 0}
+.dcard{display:flex;gap:12px;align-items:flex-start;padding:12px 13px;border-radius:13px;background:var(--paper);border:1px solid var(--line)}
+.dcard .dm{flex:none;min-width:66px;text-align:center;padding:5px 8px;border-radius:10px;background:var(--green3);color:#fff;font-size:22px;font-weight:800;line-height:1.3;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+@media (prefers-color-scheme:dark){.dcard .dm{color:#08130e}}
+.dcard .dt{font-size:19px;font-weight:600;line-height:1.55;letter-spacing:-.02em;color:var(--ink)}
+.dcard .dt b{font-weight:800;color:var(--green)}
+.dkey{margin:14px 0 0;padding:12px 14px;border-radius:12px;background:var(--green);color:#fff;font-size:20px;font-weight:800;line-height:1.45;text-align:center;letter-spacing:-.02em}
+.dkey b{color:#ffd166}
+.vids{display:grid;gap:9px;margin-top:14px}
+.vbtn{display:flex;align-items:center;gap:11px;min-height:54px;padding:11px 15px;border-radius:13px;background:var(--paper);border:2px solid var(--green3);color:var(--green);font-size:18.5px;font-weight:800;line-height:1.3;letter-spacing:-.02em;text-decoration:none}
+.vbtn:active{transform:translateY(1px)}
+.vbtn .vic{flex:none;display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:var(--green3);color:#fff;font-size:13px;line-height:1}
+@media (prefers-color-scheme:dark){.vbtn .vic{color:#08130e}}
+.vbtn .vsub{display:block;margin-top:2px;font-size:14px;font-weight:600;color:var(--muted);letter-spacing:-.01em}
+.vhint{margin:8px 0 0;font-size:14.5px;color:var(--muted);line-height:1.5;text-align:center}
 /* ---- 인쇄: 1쪽 A4 ---- */
 @page{size:A4;margin:9mm 10mm}
 @media print{
@@ -74,35 +96,50 @@
   .sheet{box-shadow:none;border-radius:0;padding:0}
   .audiolesson{display:none !important}
   body{font-size:9px}
-  .title{font-size:19px;margin:3px 0 2px}
-  .who{font-size:10px}
-  .ctx{margin:5px 0 0;padding:5px 8px;font-size:9.5px;border-radius:7px}
+  .title{font-size:18.5px;margin:3px 0 2px}
+  .who{font-size:9.6px}
+  .ctx{margin:5px 0 0;padding:5px 8px;font-size:9.2px;line-height:1.5;border-radius:7px}
   .brand{font-size:7px}
-  .glance{margin-top:9px;padding-top:8px}
-  .glance h2{font-size:13px;margin:0 0 6px}
-  .checks{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
-  .checks li{padding:6px 7px;margin:0;gap:6px;border-radius:8px}
-  .checks .cn{width:19px;height:19px;font-size:11px;margin-top:1px}
-  .checks .ct{font-size:12.5px}
-  .checks .cd{font-size:10.3px;line-height:1.5;margin-top:1px}
-  .badge{font-size:8px;padding:1px 5px}
-  .step{margin-top:10px;padding-top:8px;break-inside:avoid}
-  .stephead{gap:6px;margin-bottom:5px}
-  .stephead .num{font-size:18px}
-  .stephead h2{font-size:15px}
-  .stephead .tag{font-size:8.5px;padding:2px 6px}
-  .row{margin-bottom:5px}
-  .row .lab{font-size:8px;margin-bottom:1px}
-  .row p{font-size:10.8px;line-height:1.55}
-  .row.res p{font-size:11.3px}
-  .rx{padding:6px 8px 7px;border-radius:8px;margin-top:3px;box-shadow:none}
-  .rx .rxlab{font-size:8px;margin-bottom:1px}
-  .rx p{font-size:11.4px;line-height:1.5}
-  .rx .sub{font-size:9.8px;margin-top:3px}
-  .tips{margin-top:4px}
-  .tips li{font-size:10px;padding-left:12px;margin-bottom:2px}
+  .glance{margin-top:9px;padding-top:7px}
+  .glance h2{font-size:13px;margin:0 0 5px}
+  .checks{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
+  .checks li{padding:5px 6px;margin:0;gap:5px;border-radius:7px}
+  .checks .cn{width:17px;height:17px;font-size:10px;margin-top:1px}
+  .checks .ct{font-size:11.3px;line-height:1.25}
+  .checks .cd{font-size:9.3px;line-height:1.4;margin-top:1px}
+  .badge{font-size:7.5px;padding:0 4px}
+  .step{margin-top:5px;padding-top:5px;break-inside:avoid}
+  .stephead{gap:6px;margin-bottom:4px}
+  .stephead .num{font-size:17px}
+  .stephead h2{font-size:14.5px}
+  .stephead .tag{font-size:8px;padding:2px 5px}
+  .row{margin-bottom:3px}
+  .row .lab{font-size:7.8px;margin-bottom:1px}
+  .row p{font-size:10.2px;line-height:1.48}
+  .row.res p{font-size:10.6px}
+  .rx{padding:4px 7px 5px;border-radius:7px;margin-top:3px;box-shadow:none}
+  .rx .rxlab{font-size:7.8px;margin-bottom:0}
+  .rx p{font-size:10.5px;line-height:1.44}
+  .rx .sub{font-size:9.1px;line-height:1.42;margin-top:2px}
+  .tips{margin-top:3px}
+  .tips li{font-size:9.2px;line-height:1.45;padding-left:11px;margin-bottom:1px}
   .fold{display:none !important}
-  .foot{margin-top:10px;font-size:7.5px;line-height:1.5}
+  /* 거리 맞추기 인쇄 압축 */
+  .dist{margin-top:5px;padding:5px 7px 6px;border-radius:6px}
+  .dist h3{font-size:11.5px;margin:0;line-height:1.25}
+  .dist .dsub{font-size:8.6px;margin:0 0 2px;line-height:1.35}
+  .dist p.dt{font-size:9.4px;line-height:1.42;margin:0 0 2px}
+  .dgrid{grid-template-columns:repeat(2,1fr);gap:3px;margin:3px 0 0}
+  .dcard{padding:3px 5px;gap:4px;border-radius:5px}
+  .dcard .dm{min-width:26px;font-size:10px;padding:1px 3px;border-radius:4px}
+  .dcard .dt{font-size:8.7px;line-height:1.36}
+  .dkey{margin:3px 0 0;padding:3px 5px;border-radius:5px;font-size:10.2px;line-height:1.3}
+  .vids{display:flex;gap:5px;margin-top:3px}
+  .vbtn{flex:1;min-height:0;padding:3px 5px;gap:3px;border-width:1px;border-radius:5px;font-size:9.3px;line-height:1.2}
+  .vbtn .vic{width:13px;height:13px;font-size:5.5px}
+  .vbtn .vsub{display:none}
+  .vhint{display:none}
+  .foot{margin-top:4px;font-size:7.2px;line-height:1.4}
 }</style></head><body><div class="page"><div class="sheet">
 <div class="brand">HAESU GOLF SCHOOL</div>
 <h1 class="title">라오스 필드 집중 레슨</h1>
@@ -142,6 +179,25 @@
 <div class="row how"><span class="lab">오늘 이렇게</span><p><b>팔은 지켜 두고</b>, 손목을 써서 곡괭이질하듯이 <b>헤드만 어깨 위로 바로 올렸다가 위에서 아래로 바로 떨어뜨리며</b>, 채 바운스로 지면을 탁탁 내려치는 연습을 시켰습니다.</p></div>
 <div class="row res"><span class="lab">결과</span><p>공이 <b>팡팡 뜨고</b> 어프로치·벙커가 좋아졌습니다.</p></div>
 <div class="rx"><span class="rxlab">라오스 필드에서는</span><p>러프에서도 벙커에서도 <b>팔은 지키고, 손목 곡괭이질로 바운스를 탁탁</b> 내려치세요.</p></div>
+
+<div class="dist">
+<h3>어프로치 거리 맞추기 — 뒤꿈치와 배꼽</h3>
+<p class="dsub">샌드웨지 기준 · 어프로치는 거리가 아니라 스윙 크기로 맞춥니다</p>
+<p class="dt">거리마다 <b>스윙 크기 기준</b>을 정해 놓고 칩니다. 보통 <b>10m·20m·30m·50m</b>가 기준이고, 거리 나가는 분은 <b>60~70m까지</b> 스윙 크기로 조절합니다.</p>
+<p class="dt"><b>웨지는 풀스윙한다고 멀리 가지 않습니다.</b> 하프스윙 이상, 50m 이상은 스윙을 키워도 높게 뜨기만 하지 비거리가 규칙적으로 늘지 않습니다. 웨지로 100m를 보낼 수 있어도 <b>60~70m까지만</b> 안정적으로 치고, 그다음 클럽으로 거리를 맞춥니다.</p>
+<div class="dgrid">
+<div class="dcard"><span class="dm">20m</span><span class="dt"><b>20m는 20m 스윙으로.</b> 짧은 거리에 큰 스윙을 쓰면 그린 밖으로 넘어갑니다.</span></div>
+<div class="dcard"><span class="dm">30m</span><span class="dt">양발 <b>뒤꿈치가 떨어지지</b> 않고, 손이 허리 높이 정도까지 오며 골반이 움직여 흔들립니다.</span></div>
+<div class="dcard"><span class="dm">40m</span><span class="dt">다운스윙 때 <b>오른발 뒤꿈치가 살짝</b> 떨어지는 정도. 골반이 더 움직여 팔로우가 커집니다.</span></div>
+<div class="dcard"><span class="dm">50m</span><span class="dt"><b>배꼽이 타깃을 정면으로</b> 볼 정도로 움직이고, 오른발 뒤꿈치가 다 떨어집니다.</span></div>
+</div>
+<p class="dkey">어프로치는 <b>뒤꿈치와 배꼽</b>으로 확인합니다.</p>
+<div class="vids">
+<a class="vbtn" href="https://www.youtube.com/watch?v=g55ZjUyI_M4" target="_blank" rel="noopener"><span class="vic">▶</span><span>거리 맞추는 방법 ①<span class="vsub">해수 골프 골프 전과 · 어프로치-2</span></span></a>
+<a class="vbtn" href="https://www.youtube.com/watch?v=jI-sBPSOsRk" target="_blank" rel="noopener"><span class="vic">▶</span><span>거리 맞추는 방법 ②<span class="vsub">해수 골프 골프 전과 · 어프로치-4</span></span></a>
+</div>
+<p class="vhint">영상을 누르면 유튜브 새 창에서 열립니다.</p>
+</div>
 </section>
 
 <section class="step">
@@ -158,7 +214,7 @@
 <details class="fold"><summary>세 가지 처방만 다시 보기</summary><div class="fb">
 <ul class="tips">
 <li><b>빈스윙</b> — 단발성 말고, 좌우로 3~5회 스피드 내어 “하나, 둘, 하나, 둘”</li>
-<li><b>어프로치</b> — 팔은 지키고, 손목 곡괭이질, 바운스로 탁탁</li>
+<li><b>어프로치</b> — 팔은 지키고, 손목 곡괭이질, 바운스로 탁탁 · 거리 맞추기는 뒤꿈치와 배꼽으로</li>
 <li><b>퍼팅</b> — 복부 근육 회전으로 어깨 시소, “하나에 들어서 둘에 들어오는 것”, 다운스윙은 왼발 앞에서 멈춤</li>
 </ul>
 </div></details>
