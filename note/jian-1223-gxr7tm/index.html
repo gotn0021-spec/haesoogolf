@@ -301,7 +301,7 @@
     var frame = btn.getAttribute('data-frame');
     media.innerHTML = '<img src="cuts/' + view + '_' + (n.length < 2 ? '0' + n : n) + '.jpg" alt="' + esc(title) + '" width="720" height="1280" />';
     mtitle.innerHTML = esc(title);
-    var stateName = state === 'good' ? '양호' : (state === 'warn' ? '주의' : (state === 'fix' ? '주의' : '확인 필요'));
+    var stateName = state === 'good' ? '양호' : (state === 'warn' ? '주의' : (state === 'fix' ? '고침' : '확인 필요'));
     mjudg.className = 'judg ' + state;
     mjudg.innerHTML = '<span class="jb">' + stateName + '</span>' + esc(judg);
     var _b = btn.getAttribute('data-base') || '';
