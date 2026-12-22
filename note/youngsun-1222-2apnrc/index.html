@@ -138,6 +138,17 @@
 .cuts .cutgrid .judg .jb{font-size:10.5px;padding:2px 6px;margin-right:4px}
 .cuts .cutgrid figure{break-inside:avoid}
 .cuts .cap{margin-top:14px}
+/* ---- 오늘 레슨 — 게임 운영·필드 적용 (2026-12-22) ---- */
+.gamesec{margin:26px 0 0;padding:18px 16px 16px;border-radius:16px;background:rgba(42,122,94,.08);border:1px solid rgba(42,122,94,.24)}
+.gamesec h2{font-size:19px;font-weight:800;color:var(--green);margin:0 0 8px;letter-spacing:-.01em}
+.gamesec .gintro{font-size:15.5px;font-weight:700;line-height:1.58;color:var(--green3);margin:0 0 12px}
+.gamesec h3{font-size:15.5px;font-weight:800;color:var(--gold);margin:15px 0 6px}
+.gamesec p{font-size:16.5px;font-weight:600;line-height:1.62;color:var(--soft);margin:0 0 9px;letter-spacing:-.01em}
+.gamesec p b{color:var(--ink)}
+.gamesec .gtask{list-style:none;margin:0;padding:0;counter-reset:gt}
+.gamesec .gtask li{counter-increment:gt;position:relative;padding-left:32px;font-size:16.5px;font-weight:700;line-height:1.6;color:var(--soft);margin-bottom:8px}
+.gamesec .gtask li:last-child{margin-bottom:0}
+.gamesec .gtask li::before{content:counter(gt);position:absolute;left:0;top:2px;width:22px;height:22px;border-radius:50%;background:rgba(42,122,94,.14);color:var(--green3);font-size:13px;font-weight:800;text-align:center;line-height:22px}
 @media print{.cuts{display:none !important}.audiolesson{display:none !important}}
 
 @page{size:A4;margin:9mm 8mm}
@@ -170,12 +181,19 @@
   .cap{font-size:7.8px;margin-top:4px}
   .folds{display:none !important}
   .foot{font-size:7.6px;margin-top:4px;line-height:1.4}
+  .gamesec{margin-top:7px;padding:7px 9px 6px;border-radius:8px;break-inside:auto}
+  .gamesec h2{font-size:11px;margin:0 0 2px}
+  .gamesec .gintro{font-size:8.4px;line-height:1.38;margin:0 0 4px}
+  .gamesec h3{font-size:9px;margin:5px 0 1px}
+  .gamesec p{font-size:8.6px;line-height:1.4;margin:0 0 2px}
+  .gamesec .gtask li{font-size:8.6px;line-height:1.4;padding-left:14px;margin-bottom:1px}
+  .gamesec .gtask li::before{width:10px;height:10px;font-size:6.6px;line-height:10px;top:1px}
   p a{color:inherit;text-decoration:none}
 }
 </style></head><body><div class="page"><div class="sheet">
 <div class="brand">HAESU GOLF SCHOOL</div>
 <h1 class="title">진단 · 처방전</h1>
-<div class="who">문영선 님 · <b>12/22 (화) 레슨</b> · 드라이버<br /><span class="tagline">정면(실내 연습실) · 측면(시뮬레이터) 11컷 분석 · 선행 분석</span></div>
+<div class="who">문영선 님 · <b>12/22 (화) 레슨</b> · 드라이버<br /><span class="tagline">정면(실내 연습실) · 측면(시뮬레이터) 11컷 분석 · 레슨 전 영상 분석</span></div>
 <div class="dxname"><span>진단명</span>상체 오른쪽 쏠림 · 백스윙에서 몸이 서며 클럽이 넘어감</div>
 
 <section class="audiolesson" aria-label="1분 음성 레슨 듣기">
@@ -194,7 +212,26 @@
 <div class="line"><div class="k">③ 핵심 원인 <span>하나</span></div><div class="v cause">테이크백에서 클럽 헤드가 오른발 바깥으로 먼저 나가고, 백스윙에서 몸이 서면서 클럽 헤드가 손보다 위로 넘어갑니다. 그래서 상체가 오른쪽에 남은 채 내려오고, 임팩트에서도 몸이 선 채 팔로우에서 샤프트가 오른팔과 직각이 되지 않습니다.</div></div>
 <div class="line"><div class="k">④ 처방 <span class="badge">방법의 전환</span></div><div class="v rx">테이크백은 손이 오른발 위를 지날 때 클럽 헤드를 손 아래에 두고 어드레스 샤프트 라인을 따라 뒤로만 빼고, 백스윙은 왼팔이 지면과 평행이 되는 지점에서 샤프트가 지면과 평행이 될 때까지만 올리고 멈추세요. 다운스윙은 왼무릎·골반이 먼저 돌아 내려와, 팔로우에서 오른팔이 지면과 수평일 때 샤프트가 직각으로 서고 왼팔꿈치–어깨가 평행으로 마무리되게 하세요 — 하프 스윙 위주로.</div></div>
 </section>
-<p class="note-line"><b>선행 안내</b> 이 진단서는 레슨 전에 영상 2편만으로 먼저 정리한 선행 분석입니다. 실제 레슨에서 말씀하신 내용을 주시면 그 말씀에 맞춰 바로 보완해 다시 올려드리겠습니다.</p>
+<p class="note-line"><b>레슨 전 영상 분석</b> 이 스윙 진단·처방은 레슨 전에 받은 영상 2편으로 먼저 분석한 내용입니다. 오늘 레슨(게임 운영·전략)과는 별개로 그대로 유지합니다.</p>
+
+<section class="gamesec" id="gamelesson"><h2>오늘 레슨 — 게임 운영·필드 적용</h2>
+<p class="gintro">오늘 레슨은 스윙 교정이 아니라 필드(스크린) 게임 운영과 전략에 대한 레슨이었습니다. 아래 스윙 진단·처방은 레슨 전 영상 분석으로 그대로 유지합니다.</p>
+<h3>오늘 상황</h3>
+<p>어제는 다른 스크린에서 쳤는데 화면 분위기가 너무 다르니 주눅이 들어 하다 중단하고, 하프스윙 위주로 연습해 조금 안정시킨 뒤 마무리했습니다. 오늘은 평소 다니던 서현W에서 정상적으로 했는데, 처음에는 어제 영향으로 주눅이 들어 잘 안 됐습니다.</p>
+<h3>전략을 바꿨습니다 — 편한 클럽으로</h3>
+<p>게임 초반에는 더블보기·트리플보기가 많이 나왔습니다. 그래서 거리에 맞는 클럽을 잡아 무조건 치는 것이 아니라, 조금 짧게 나가더라도 편하게 휘두를 수 있는 클럽을 잡고 치게 했습니다. 공이 1개·2개씩 맞아 나가다 보니 주눅 들었던 부담감이 좀 안정됐고, 잘 안 맞았던 4번 우드도 쳐보고 후반으로 갈수록 안정을 되찾았습니다.</p>
+<h3>오늘 샷 포인트</h3>
+<p>골반 각을 잡아 주저앉혀서 발바닥에 지면을 묵직하게 눌러주고, 오른쪽 어깨가 턱을 지나서 왼발까지 딱 들어간 다음에 피니시에서 무조건 내리지 않고 버티게 했습니다. 샤프트가 원위치까지 넘어간 상태에서 버티기, 바로 내리지 않기 — 그러면 미스샷을 하더라도 무난한 결과가 나와서 게임 운영에 전혀 지장이 없습니다. 그렇게 하니 후반에는 거의 정상까지 돌아왔습니다.</p>
+<h3>오늘의 핵심</h3>
+<p>플레이하면서 실수를 안 하는 게 중요한 게 아니라, <b>실수하더라도 무난한 결과가 나오는 게 실력</b>입니다. 실수를 안 하려고 하면 몸이 너무 경직되는데, “실수해도 괜찮다, 다음 샷만 가서 하면 된다”라고 생각하면 이완돼서 오히려 결과가 좋아집니다.</p>
+<h3>오늘의 게임 운영 연습 과제</h3>
+<ol class="gtask">
+<li>편한 클럽을 선택해 1~2개 맞히기 우선 — 거리 고집은 금지</li>
+<li>피니시에서 샤프트가 원위치까지 넘어간 채 바로 내리지 않고 버티기</li>
+<li>골반 각을 잡아 발바닥으로 지면을 묵직하게 누르며, 오른어깨가 턱을 지나 왼발까지 들어가게 — 빈 스윙 10회</li>
+</ol>
+<p class="note-line fine">위 「연습 방법」의 스윙 연습 1~4는 그대로 해 주세요.</p>
+</section>
 
 <div class="duo">
 <section class="goodsec"><h2>잘된 점</h2>
