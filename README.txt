@@ -1,0 +1,1 @@
+v1.6.10-cloud test apk — first screen adds a 3-cut filming guide above the video buttons: 3 self-drawn SVG illustrations + short haeyo-che lines (phone at waist height, face-on at belly / down-line behind hands and club, slow motion for a clearer look). No numbers, no competitor assets. Six languages (ko/en/vi/th/fil/ja). Mic continuous listening (v1.6.9) unchanged.
