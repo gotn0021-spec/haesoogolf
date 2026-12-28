@@ -1,0 +1,1 @@
+v1.6.9-cloud test apk — mic listening no longer stops mid-sentence: auto-restarts recognition after each final/short end while the user is still listening, appends segments to the same memo field; tap again to stop; 3 consecutive errors max; ko/en/etc.
