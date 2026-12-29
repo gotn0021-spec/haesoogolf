@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="ko"><head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="robots" content="noindex,nofollow,noarchive" />
+<meta name="referrer" content="no-referrer" />
+<meta name="theme-color" content="#0e3b2e" />
+<title>이원일 님 스윙 진단·처방 (12/29) · 해수골프스쿨</title>
+<style>
+:root{--bg:#0b1c15;--bg2:#11342a;--paper:#fffdf7;--ink:#14241c;--soft:#3d5148;--muted:#68786f;--line:#e4dac5;--green:#0e3b2e;--green3:#1f6f55;--gold:#f0c35a;--gold2:#c9922a;--terra:#b25f39;--dark:#0b1c15;}
+*{box-sizing:border-box;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(120% 60% at 50% 0%,#14503e 0%,#0e2e24 42%,#0a1a13 100%) fixed;color:#f7f2e4;font-family:Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:17px;line-height:1.6;letter-spacing:-.01em;word-break:keep-all}
+a{color:inherit}
+.page{max-width:620px;margin:0 auto;padding:20px 14px calc(54px + env(safe-area-inset-bottom))}
+.brand{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.22em;color:#9fc7b4}
+.hero{padding:6px 4px 2px}
+.who{font-size:14.5px;color:#c9dfd2;margin-top:8px;font-weight:600}
+.who b{color:#f7f2e4}
+.hero h1{font-size:31px;line-height:1.22;font-weight:900;letter-spacing:-.035em;margin:8px 0 6px;color:#fff9e8}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.sub{font-size:17px;font-weight:700;color:#f0c35a;letter-spacing:-.02em;margin:0}
+.dx{margin:14px 0 0;display:inline-block;font-size:14px;font-weight:800;line-height:1.45;color:#d7f0e4;background:rgba(240,195,90,.14);border:1.5px solid rgba(240,195,90,.5);border-radius:14px;padding:8px 13px}
+.dx span{display:block;font-size:11px;letter-spacing:.08em;color:var(--gold);font-weight:800;margin-bottom:2px}
+/* audio */
+.audio{margin:16px 0 0;padding:15px 15px 12px;border-radius:22px;background:linear-gradient(135deg,#0a2e24,#1d6a51);border:1.5px solid rgba(255,255,255,.14);box-shadow:0 20px 40px -24px rgba(0,0,0,.9)}
+.audio.end{background:linear-gradient(135deg,#3b2a08,#6d4a10);margin-top:10px}
+.albtn{display:flex;align-items:center;gap:12px;width:100%;min-height:62px;border:0;cursor:pointer;background:#f0c35a;color:#1a2b22;border-radius:999px;padding:9px 18px 9px 9px;font-family:inherit;font-size:19px;font-weight:900;letter-spacing:-.02em;line-height:1.15;text-align:left;box-shadow:0 10px 20px -12px rgba(0,0,0,.7)}
+.albtn .ico{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#123a2d;color:#f0c35a;font-size:16px;line-height:1}
+.albtn.playing{background:#fff}
+.albtn.playing .ico{background:#1a2b22;color:#fff}
+.altrack{display:flex;align-items:center;gap:10px;margin-top:11px}
+.altrack input[type=range]{flex:1;min-width:0;height:26px;accent-color:#f0c35a;cursor:pointer}
+.altime{flex:none;font-variant-numeric:tabular-nums;font-size:13.5px;font-weight:800;color:#e6f4ee}
+.alhint{margin:7px 0 0;font-size:12.5px;color:#cfe6dc;line-height:1.45}
+/* deck */
+.deckwrap{margin:20px -14px 0;position:relative}
+.deck{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 14px 14px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.deck::-webkit-scrollbar{display:none}
+.card{flex:0 0 86%;min-width:0;scroll-snap-align:center;background:var(--paper);color:var(--ink);border-radius:24px;padding:20px 18px 18px;box-shadow:0 22px 40px -28px rgba(0,0,0,.9);display:flex;flex-direction:column;min-height:390px}
+.card .kick{font-size:12px;font-weight:900;letter-spacing:.02em;color:var(--green3);display:flex;align-items:center;gap:7px}
+.card .kick i{display:inline-block;width:22px;height:2px;background:var(--gold2);border-radius:2px}
+.card h2{font-size:26px;line-height:1.25;font-weight:900;letter-spacing:-.035em;margin:8px 0 12px;color:var(--green)}
+.card p.lead{font-size:17px;font-weight:700;line-height:1.55;color:var(--soft);margin:0 0 10px}
+.card ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:9px}
+.card ul li{position:relative;padding-left:22px;font-size:16.5px;font-weight:650;line-height:1.5;color:var(--ink)}
+.card ul li::before{content:"";position:absolute;left:5px;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--gold2)}
+.card ol{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:11px;counter-reset:rx}
+.card ol li{counter-increment:rx;position:relative;padding-left:38px;font-size:16.5px;font-weight:700;line-height:1.5}
+.card ol li::before{content:counter(rx);position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:9px;background:var(--green);color:#f0c35a;font-size:14px;font-weight:900;display:grid;place-items:center;line-height:1}
+.card .small{font-size:13.5px;color:var(--muted);font-weight:600;line-height:1.5;margin:10px 0 0}
+.card .big{font-size:20px;font-weight:900;line-height:1.35;color:var(--green3);letter-spacing:-.03em;margin:0 0 8px}
+.card .gold{color:#8a6116}
+.card .warn{color:#a1492a}
+.card .bite{font-size:19px;font-weight:900;line-height:1.4;color:var(--green);margin:2px 0 10px;letter-spacing:-.03em}
+.card .quote{font-size:15.5px;font-weight:650;line-height:1.55;color:var(--soft);margin:0;padding:11px 12px;border-radius:12px;background:rgba(42,122,94,.08)}
+.card .thumbs{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin:2px 0 8px}
+.card .tl{font-size:12px;font-weight:900;color:var(--green3);margin:4px 0 0;letter-spacing:.01em}
+.card .thumbs .th{display:block}
+.th{position:relative;display:block;width:100%;padding:0;border:0;background:#0f1712;border-radius:9px;overflow:hidden;cursor:zoom-in;aspect-ratio:9/16}
+.th img{display:block;width:100%;height:100%;object-fit:cover}
+.th i{position:absolute;left:0;top:0;font-style:normal;background:rgba(14,59,46,.86);color:#fff;font-size:10px;font-weight:800;line-height:1;padding:3px 4px;border-bottom-right-radius:6px}
+.dots{display:flex;justify-content:center;gap:6px;margin:2px 0 0}
+.dots span{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.28)}
+.dots span.on{background:var(--gold);width:18px;border-radius:99px}
+.hintdeco{font-size:12.5px;color:#a9c6b8;text-align:center;margin:0 0 6px}
+/* folds */
+.folds{margin-top:22px}
+details.fold{border-top:1px solid rgba(255,255,255,.16)}
+details.fold summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:16.5px;font-weight:800;color:#f1e6cf;padding:17px 4px;letter-spacing:-.02em}
+details.fold summary::-webkit-details-marker{display:none}
+details.fold summary::after{content:"＋";color:var(--gold);font-weight:800;font-size:18px;line-height:1}
+details.fold[open] summary::after{content:"－"}
+.fb{padding:0 2px 24px;color:#e8ded0}
+.fb h3{font-size:17px;font-weight:900;color:var(--gold);margin:18px 0 7px;letter-spacing:-.02em}
+.fb h3:first-child{margin-top:2px}
+.fb h4{font-size:15px;font-weight:900;color:#f4d489;margin:16px 0 5px}
+.fb p{font-size:15.5px;line-height:1.68;margin:0 0 9px;color:#e9e0d2}
+.fb p b{color:#fff8e7}
+.note-line{font-size:14.5px;line-height:1.62;margin:8px 0;color:#e3d8c6}
+.note-line b{color:#f4d489}
+.note-line.fine{font-size:12.5px;color:#abc6b8}
+.basebox{margin:12px 0 0;padding:13px 14px;border-radius:14px;background:rgba(240,195,90,.1);border:1.5px solid rgba(240,195,90,.32)}
+.basebox p{font-size:14.5px;line-height:1.65;color:#f2e7d4;margin:0}
+.cutgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:6px}
+@media (max-width:430px){.cutgrid{grid-template-columns:repeat(2,1fr)}}
+.cut{margin:0;min-width:0}
+.cutopen{display:block;position:relative;width:100%;padding:0;border:0;background:#0f1712;border-radius:12px;overflow:hidden;cursor:zoom-in}
+.cutopen img{display:block;width:100%;height:auto}
+.cutopen .no{position:absolute;left:0;top:0;background:rgba(14,59,46,.9);color:#fff;font-size:12px;font-weight:800;line-height:1;padding:5px 7px;border-bottom-right-radius:9px}
+.cut figcaption{font-size:13px;font-weight:800;color:#e8dcc4;margin-top:6px;line-height:1.3}
+.cut .subcap{display:none}
+.judg{margin:4px 0 0;font-size:12.5px;font-weight:800;line-height:1.4;color:#e6dcc9}
+.judg .jb{display:inline-block;font-size:10.5px;font-weight:900;border-radius:6px;padding:2px 5px;margin-right:4px}
+.judg.good .jb{color:#0e6b4f;background:rgba(110,231,183,.22)}
+.judg.warn .jb{color:#ffd166;background:rgba(255,196,0,.18)}
+.judg.check .jb{color:#d8e2dc;background:rgba(200,215,205,.18)}
+.judg.good{color:#8fe3bd}.judg.warn{color:#ffd88a}.judg.check{color:#d3dfd7}
+.sheetlink{display:block;margin:6px 0 12px;border-radius:14px;overflow:hidden;background:#0f1712;box-shadow:0 14px 26px -20px rgba(0,0,0,.9)}
+.sheetlink img{display:block;width:100%;height:auto}
+.sheetcap{font-size:13px;color:#c6d9cf;margin:0 0 16px}
+.clip2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:520px){.clip2{grid-template-columns:1fr}}
+.shot{margin:0}
+.shot figcaption{font-size:14.5px;font-weight:800;color:#f2e7d4;margin:0 0 7px}
+.clipvid{display:block;width:100%;border-radius:14px;background:#0f1712}
+.vidbtn{margin-top:8px;width:100%;border:0;border-radius:999px;background:rgba(240,195,90,.18);color:#ffe2a3;font:inherit;font-size:14px;font-weight:800;padding:10px 12px;cursor:pointer}
+.vids{display:flex;flex-direction:column;gap:8px;margin:10px 0 0}
+.vbtn{display:block;text-decoration:none;color:#ffe3a6;font-size:15px;font-weight:800;padding:12px 14px;background:rgba(240,195,90,.1);border:1px solid rgba(240,195,90,.22);border-radius:12px;line-height:1.42}
+.vbtn em{font-style:normal;font-weight:600;font-size:13.5px;color:#c9b98f;margin-left:4px}
+.vbtn small{display:block;font-size:12px;font-weight:600;color:#bfae86;margin-top:2px}
+.dl{display:flex;gap:12px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:14.5px;line-height:1.55}
+.dlk{flex:none;width:78px;color:#f4d489;font-weight:800;font-size:13px;padding-top:2px}
+.dlv{flex:1;min-width:0;color:#e9e0d2;font-weight:600}
+.foot{margin:28px 4px 0;font-size:12.5px;color:#9db7aa;line-height:1.9;text-align:center}
+/* modal */
+.modal{position:fixed;inset:0;z-index:90;display:none;align-items:flex-start;justify-content:center;padding:16px 10px 28px;background:rgba(3,10,7,.9);overflow-y:auto;-webkit-overflow-scrolling:touch}
+.modal.on{display:flex}
+.modalbox{position:relative;width:100%;max-width:480px;background:#101c16;color:#f4efe2;border-radius:18px;padding:12px 12px 16px;box-shadow:0 24px 60px rgba(0,0,0,.8)}
+.mclose{position:absolute;right:8px;top:8px;z-index:2;width:44px;height:44px;border:0;border-radius:50%;background:rgba(0,0,0,.6);color:#fff;font-size:20px;cursor:pointer}
+#modalMedia img,#modalMedia video{display:block;width:100%;height:auto;border-radius:12px;background:#000}
+.mtitle{font-size:17px;font-weight:900;margin:10px 2px 4px}
+.mmodal .judg{font-size:14px}
+#modalMemo{margin-top:8px}
+#modalMemo p{font-size:14px;line-height:1.6;margin:0 0 8px;color:#e9e0d2}
+#modalMemo p b{color:#f4d489;margin-right:5px}
+#modalMemo p.iss b{color:#ffb38f}
+@media (min-width:560px){.hero h1{font-size:36px}.card{flex-basis:78%}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.printonly{display:none}
+@media print{
+  @page{size:A4;margin:8mm 9mm}
+  body{background:#fff !important;color:#12241c !important;font-size:11.5px;line-height:1.46}
+  .page{max-width:none;margin:0;padding:0}
+  .hero,.deckwrap,.folds,.foot,.modal{display:none !important}
+  .printonly{display:block !important}
+  .printonly .brand{font-family:ui-monospace,Menlo,monospace;font-size:9px;letter-spacing:.18em;color:#5a6b61}
+  .printonly h1{font-size:22px;font-weight:900;margin:5px 0 3px;color:#0e3b2e;letter-spacing:-.02em}
+  .printonly .pw{font-size:11px;color:#3d5148;margin:0 0 7px}
+  .printonly .pdx{font-size:12.2px;font-weight:900;color:#1f6f55;margin:4px 0 9px}
+  .printonly h2{font-size:13px;font-weight:900;color:#8a6116;margin:10px 0 4px;padding-top:7px;border-top:1px solid #ddd3bd}
+  .printonly p{margin:0 0 4px;font-size:11.2px}
+  .printonly ul,.printonly ol{margin:0 0 3px;padding-left:14px}
+  .printonly li{font-size:11.2px;margin-bottom:3px}
+  .printonly .pcol{display:grid;grid-template-columns:1fr 1fr;gap:4px 14px}
+  .printonly .pcol div{font-size:10.6px;line-height:1.42}
+  .printonly b{color:#0e3b2e}
+}
+</style></head>
+<body>
+<div class="page">
+<header class="hero">
+  <div class="brand">HAESU GOLF SCHOOL</div>
+  <div class="who">이원일 님 · <b>12/29 (화)</b> 레슨 · 드라이버</div>
+  <h1>백스윙 쏠림은 그대로,<br /><em>임팩트 왼쪽 어깨가 솟아요</em></h1>
+  <p class="sub">어깨 높이 편차 유지 · 양쪽 어깨 교차 · 백스윙 3분의 1 · 왼무릎·골반이 먼저 · 팔로우 샤프트 직각 · 가슴이 왼발 위로</p>
+  <div class="dx"><span>진단명</span>백스윙 상체·머리 오른쪽 쏠림과 일어섬 — 다운스윙은 손이 먼저, 임팩트에서 왼쪽 어깨가 솟는 몸 뒤집힘</div>
+  
+<div class="audio" aria-label="1분 스피치 듣기">
+  <button type="button" class="albtn" id="alPlay" aria-label="1분 스피치 재생"><span class="ico" id="alIco">▶</span><span id="alTxt">1분 스피치 듣기</span></button>
+  <div class="altrack">
+    <input type="range" id="alSeek" min="0" max="100" value="0" step="0.1" aria-label="듣기 진행 막대" />
+    <span class="altime"><span id="alCur">0:00</span> / <span id="alDur">1:38</span></span>
+  </div>
+  <p class="alhint">오늘의 진단과 처방 — 1분 스피치로 먼저 들어보세요</p>
+  <audio id="alAudio" src="lesson-audio.mp3" preload="metadata"></audio>
+</div>
+</header>
+
+<div class="printonly" id="printSummary">
+  <div class="brand">HAESU GOLF SCHOOL</div>
+  <h1>이원일 님 스윙 진단·처방 — 12/29 (화) 레슨 · 드라이버</h1>
+  <p class="pw">정면(7733)·측면(7734) 영상 2편 11컷 판독 · 1분 음성 레슨(1:38) · 마무리 스피치(0:18)</p>
+  <p class="pdx">진단명 · 백스윙 상체·머리 오른쪽 쏠림과 일어섬 — 다운스윙은 손이 먼저, 임팩트에서 왼쪽 어깨가 솟는 몸 뒤집힘</p>
+  <h2>오늘의 문제 — 한 줄</h2>
+  <p>백스윙에서 상체와 머리가 오른쪽으로 쏠리며 일어서고(머리 약 52픽셀, 척추 기울기 약 23도 → 약 12도), 다운스윙 전환에서 손이 먼저 내려오는데 왼무릎·골반은 제자리입니다. 임팩트에서 왼쪽 어깨가 솟아 어깨 경사가 커지고(약 16도 → 약 37도), 그래서 팔로우에서 오른팔은 수평인데 샤프트가 직각까지 서지 못합니다(수평에서 약 24도 위). 피니시에서는 가슴이 왼발까지 약 49픽셀 덜 옵니다.</p>
+  <h2>오늘의 처방 — 다섯</h2>
+  <ol>
+    <li><b>어깨 높이 편차를 지켜 양쪽 어깨 교차</b> — 백스윙은 왼쪽 어깨가 눌리듯 ↓, 오른쪽 어깨가 물러나듯 ↑ / 다운스윙은 왼쪽 어깨가 뒤로, 오른쪽 어깨가 앞으로. 임팩트에서 왼쪽 어깨가 솟지 않게</li>
+    <li><b>백스윙은 반도 안 되게(3분의 1)</b> — 왼쪽 어깨가 턱 밑에 살짝 와서 조금 불편해질라 하면 멈추지 말고 바로 다운스윙으로 이어 휘둘러 주기</li>
+    <li><b>다운스윙은 왼무릎·골반이 왼발 뒤꿈치 쪽으로 먼저</b> — 손은 그다음에 따라오게</li>
+    <li><b>팔로우는 오른팔이 수평일 때 샤프트 직각</b> — 오른손등이 위를 보게 (왼쪽은 막아 두고 오른쪽 어깨가 턱을 치고 왼발까지)</li>
+    <li><b>피니시는 가슴이 왼발 위까지</b> — 왼팔꿈치를 어깨 높이로 마무리</li>
+  </ol>
+  <h2>오늘 연습</h2>
+  <ul>
+    <li>양쪽 어깨 교차 10회 — 어깨 높이 편차를 지키며</li>
+    <li>백스윙 3분의 1에서 바로 다운스윙 10회 — 멈추지 않고 이어 휘둘러 주기</li>
+    <li>다운스윙 전환 빈 스윙 10회 — 왼무릎·골반이 왼발 뒤꿈치 쪽으로 먼저</li>
+    <li>팔로우 10회 — 오른팔이 수평일 때 샤프트 직각 · 오른손등 위</li>
+    <li>빈스윙 → 공 3개 → 다시 빈스윙 (10초 전후) · 공 친 뒤 마무리 자세로 6초 이상 지탱 · 내일 24시간 안에 빈스윙 몇 번</li>
+  </ul>
+  <h2>잘된 점 · 다음 레슨에서 볼 것</h2>
+  <p><b>잘된 점</b> 어드레스 안정 · 손이 오른발 위를 정확히 지나감 · 허리 높이에서 손·헤드 같은 높이 · 왼팔 수평 · 임팩트에서 머리 제자리 · 오른발 뒤꿈치는 팔로우스루까지 접지 · 끝까지 휘둘러 마무리(팔이 어깨 높이 위로, 샤프트 목 뒤).</p>
+  <p><b>다음 레슨</b> 어깨 높이 편차를 지켜 양쪽 어깨가 교차하는지 · 백스윙이 반도 안 되게 줄어드는지 · 다운스윙에서 왼무릎·골반이 먼저 왼발 뒤꿈치 쪽으로 빠지는지 · 임팩트에서 왼쪽 어깨가 솟지 않고 어깨 경사가 어드레스만큼 돌아오는지 · 팔로우에서 오른팔 수평일 때 샤프트 직각과 오른손등 위 · 피니시에서 가슴이 왼발 위까지 오는지.</p>
+  <h2>11컷 판정 요약</h2>
+  <p><b>정면</b> 01 어드레스(양호 — 어드레스 안정 · 그립 확인 필요) · 02 테이크어웨이 시작(양호 — 손은 오른발 위 · 클럽 낮게 출발) · 03 테이크백 초기(양호 — 허리 높이 · 손·헤드 같은 높이) · 04 백스윙 중간(주의 — 왼팔 수평 · 샤프트 조금 덜 섬) · 05 백스윙 탑(주의 — 샤프트 수평 · 상체 오른쪽 쏠림) · 06 다운스윙 전환(주의 — 손이 먼저 내려옴 · 하체는 제자리) · 07 다운스윙 진행 중(주의 — 어깨 경사 커짐 · 손은 벨트 높이) · 08 임팩트(주의 — 공 맞음 · 머리 제자리 · 손이 위) · 09 팔로우스루(주의 — 오른팔 수평 좋음 · 샤프트 눕다) · 10 팔로우스루 조금 더(양호 — 팔이 어깨 높이 위로 · 끝까지 휘둘러) · 11 피니시(주의 — 가슴이 왼발까지 덜 옴 · 팔꿈치 조금 아래)</p>
+  <p><b>측면</b> 01 어드레스(양호 — 척추각·팔 간격 안정 · 왼팔 보임(정상 그립)) · 02 테이크어웨이 시작(양호 — 손은 기준선 따라 · 척추각 유지) · 03 테이크백 초기(확인 필요 — 헤드가 화면 밖 — 높이 확인 필요) · 04 백스윙 중간(주의 — 왼팔 수평 · 샤프트가 아직 덜 섬) · 05 백스윙 탑(주의 — 탑에서 상체가 섬 · 머리도 올라감) · 06 다운스윙 전환(주의 — 상체 선 채 손이 먼저 내려옴) · 07 다운스윙 진행 중(주의 — 손은 벨트 높이 · 척추각 조금 선 채) · 08 임팩트(주의 — 공 맞음 · 오른발 붙음 · 척추각 조금 선 채) · 09 팔로우스루(양호 — 팔이 앞으로 뻗어 나감 · 오른발 붙음) · 10 팔로우스루 조금 더(양호 — 팔이 어깨 위로 · 오른발 뒤꿈치 들림) · 11 피니시(양호 — 곧게 선 피니시 · 샤프트 목 뒤)</p>
+  <p class="pw">확인 필요 — 그립 종류(정면 영상) · 측면 03은 클럽 헤드가 화면 밖 · 정면 02·03·07·09·10과 측면 02·04·07·09·10은 클럽 헤드가 흐리거나 화면 밖, 몸 뒤로 가려 대략의 위치입니다. 회차 표기는 12/29 (화) 레슨으로만 적었습니다. 영상 2편 선행 분석이며 레슨 구술이 오면 보완합니다.</p>
+</div>
+
+
+<div class="deckwrap">
+  <div class="deck" id="deck">
+    
+<article class="card">
+  <div class="kick"><i></i>오늘의 문제</div>
+  <h2>임팩트에서<br />왼쪽 어깨가 또 솟습니다</h2>
+  <ul>
+    <li>백스윙에서 <b>상체와 머리가 오른쪽으로 쏠리며</b> 일어서요 — 클럽이 목 뒤로 넘어가요</li>
+    <li>다운스윙 전환에서 <b class="warn">손이 먼저 내려오고</b> 왼무릎·골반은 제자리예요</li>
+    <li>임팩트에서 <b class="warn">왼쪽 어깨가 위로 솟아</b> 어깨 경사가 커져요 — 몸 뒤집힘</li>
+    <li>그래서 <b>오른팔은 수평까지 오는데</b> 샤프트가 직각까지 서지 못해요</li>
+    <li>피니시에서 <b>가슴이 왼발까지 조금 덜 와요</b></li>
+  </ul>
+  <p class="small">지난 레슨(12/22)의 '백스윙 상체 쏠림·일어섬 — 다운스윙 하체 선행'과 같은 흐름이에요. 다만 탑에서 상체가 서는 각은 조금 줄었어요.</p>
+</article>
+    
+<article class="card">
+  <div class="kick"><i></i>왜?</div>
+  <h2>어깨 경사가<br />뒤집히면 손이 풀립니다</h2>
+  <ul>
+    <li>어드레스의 <b>어깨 높이 편차</b>(오른어깨 살짝 ↓)를 스윙 내내 지켜야 해요</li>
+    <li><b>백스윙</b> — 왼쪽 어깨가 눌리듯 내려가고 오른쪽 어깨가 뒤로 물러나듯 올라감</li>
+    <li><b>다운스윙</b> — 왼쪽 어깨가 뒤로 빠지고 오른쪽 어깨가 앞으로 덤벼지듯</li>
+    <li>경사가 어드레스보다 커지면 몸이 뒤집혀 <b>캐스팅·스코핑</b></li>
+  </ul>
+</article>
+    
+<article class="card">
+  <div class="kick"><i></i>오늘의 처방</div>
+  <h2>어깨 교차 · 3분의 1<br />하체 먼저 · 샤프트 직각</h2>
+  <ol>
+    <li><b>어깨 높이 편차를 지켜 양쪽 어깨 교차</b> — 백스윙·다운스윙 반대로, 임팩트에서 왼쪽 어깨가 솟지 않게</li>
+    <li><b>백스윙은 반도 안 되게(3분의 1)</b> — 왼쪽 어깨가 턱 밑에 살짝 오면 멈추지 말고 바로 다운스윙</li>
+    <li><b>다운스윙은 왼무릎·골반이 왼발 뒤꿈치 쪽으로 먼저</b> — 손은 그다음에 따라오게</li>
+    <li><b>팔로우는 오른팔이 수평일 때 샤프트 직각</b> — 오른손등이 위를 보게</li>
+    <li><b>피니시는 가슴이 왼발 위까지</b> — 왼팔꿈치를 어깨 높이로</li>
+  </ol>
+  <p class="small">손이 먼저 내려오면 하체가 따라오지 못해요. 왼무릎·골반이 먼저 왼발 뒤꿈치 쪽으로 빠진 다음 손이 내려오게 해 주세요.</p>
+</article>
+    
+<article class="card">
+  <div class="kick"><i></i>오늘 연습</div>
+  <h2>다섯 가지 연습 10회씩</h2>
+  <ul>
+    <li><b>양쪽 어깨 교차 10회</b> — 어깨 높이 편차를 지키며</li>
+    <li><b>백스윙 3분의 1에서 바로 다운스윙 10회</b> — 멈추지 않고 이어 휘둘러 주기</li>
+    <li><b>다운스윙 전환 빈 스윙 10회</b> — 왼무릎·골반이 왼발 뒤꿈치 쪽으로 먼저</li>
+    <li><b>팔로우 10회</b> — 오른팔이 수평일 때 샤프트 직각 · 오른손등 위</li>
+    <li><b>빈스윙 → 공 3개 → 다시 빈스윙</b> — 10초 전후, 공 3개 넘기지 않기</li>
+    <li><b>공 친 뒤</b> 마무리 자세로 <b>6초 이상</b> 지탱</li>
+    <li><b>내일, 24시간 안에</b> 집에서라도 빈스윙 몇 번</li>
+  </ul>
+</article>
+    
+<article class="card">
+  <div class="kick"><i></i>잘된 점</div>
+  <h2>어드레스 · 손 오른발 위 ·<br />허리 높이 손·헤드 같은 높이</h2>
+  <ul>
+    <li><b>어드레스 안정</b> — 머리 원 안, 오른어깨가 살짝 낮은 어깨선</li>
+    <li><b>손이 오른발 위</b>로 정확히 지나가고, <b>허리 높이에서 손·헤드 같은 높이</b></li>
+    <li><b>왼팔이 지면과 나란히</b> 오는 자리</li>
+    <li><b>임팩트에서 머리가 제자리로</b> 돌아오고 <b>오른발 뒤꿈치는 팔로우스루까지 접지</b></li>
+    <li><b>끝까지 휘둘러 마무리</b> — 팔이 어깨 높이 위로, 샤프트가 목 뒤로</li>
+  </ul>
+  <p class="small">그립 종류는 영상으로 확인이 필요해요.</p>
+</article>
+    
+<article class="card">
+  <div class="kick"><i></i>다음 레슨에서 볼 것</div>
+  <h2>임팩트에서<br />왼쪽 어깨가 솟지 않는지</h2>
+  <ul>
+    <li>어깨 높이 편차를 지켜 <b>양쪽 어깨가 교차</b>하는지</li>
+    <li>백스윙이 <b>반도 안 되게(3분의 1)</b> 줄어드는지</li>
+    <li>다운스윙에서 <b>왼무릎·골반이 먼저</b> 왼발 뒤꿈치 쪽으로 빠지는지</li>
+    <li><b>임팩트에서 왼쪽 어깨가 솟지 않고</b> 어깨 경사가 어드레스만큼 돌아오는지</li>
+    <li>팔로우에서 오른팔 수평일 때 <b>샤프트 직각 · 오른손등 위</b>인지</li>
+    <li><b>피니시</b>에서 가슴이 왼발 위까지 오는지</li>
+  </ul>
+</article>
+    
+<article class="card">
+  <div class="kick"><i></i>11컷 한눈에</div>
+  <h2>오늘 스윙 11컷</h2>
+  <p class="lead">사진을 누르면 크게 볼 수 있어요.</p>
+  <p class="tl">정면</p>
+  <div class="thumbs"><button type="button" class="th cutopen" data-view="front" data-n="1" data-title="정면 01 · 어드레스" data-state="good" data-judg="어드레스 안정 · 그립 확인 필요" data-detail="머리가 머리 원 안에 있고, 오른쪽 어깨가 살짝 낮은 어깨선(약 16도)으로 자연스럽습니다. 몸이 양쪽 벽면 안에 들어와 있고, 발목 폭이 어깨보다 넓은 드라이버 스탠스(발목 사이 약 139픽셀)로 안정적입니다. 무릎은 살짝 굽어 있습니다. 그립은 영상이 멀어 왼손등 관절 수가 또렷하지 않아 확인이 필요합니다." data-keep="그립은 영상 확인 필요" aria-label="정면 01 크게 보기"><img src="cuts/front_01.jpg" alt="정면 01" width="720" height="1280" loading="lazy" /><i>1</i></button>
+<button type="button" class="th cutopen" data-view="front" data-n="2" data-title="정면 02 · 테이크어웨이 시작" data-state="good" data-judg="손은 오른발 위 · 클럽 낮게 출발" data-detail="손이 오른발 위를 지나는 자리입니다(손 중심 약 339픽셀, 오른발목 약 331픽셀 — 약 8픽셀 차). 클럽은 낮게 따라 나와 아직 지면 가까이에 있고(헤드는 흐려 대략의 위치), 머리도 어드레스 자리에서 거의 움직이지 않았습니다(약 9픽셀)." data-keep="머리 제자리 유지" aria-label="정면 02 크게 보기"><img src="cuts/front_02.jpg" alt="정면 02" width="720" height="1280" loading="lazy" /><i>2</i></button>
+<button type="button" class="th cutopen" data-view="front" data-n="3" data-title="정면 03 · 테이크백 초기" data-state="good" data-judg="허리 높이 · 손·헤드 같은 높이" data-detail="손이 벨트(허리) 높이(약 645픽셀)에 왔고(손 높이 약 643픽셀), 클럽 헤드도 손과 거의 같은 높이(약 18픽셀 아래)로 나란히 지나갑니다. 헤드는 흐려 대략의 위치입니다. 머리는 어드레스보다 약 14픽셀 왼쪽으로 조금 따라 왔습니다." data-keep="헤드는 흐려 대략 위치" aria-label="정면 03 크게 보기"><img src="cuts/front_03.jpg" alt="정면 03" width="720" height="1280" loading="lazy" /><i>3</i></button>
+<button type="button" class="th cutopen" data-view="front" data-n="4" data-title="정면 04 · 백스윙 중간" data-state="warn" data-judg="왼팔 수평 · 샤프트 조금 덜 섬" data-detail="왼팔이 지면과 거의 나란히 수평입니다(수평에서 약 8도 아래). 다만 샤프트가 왼팔과 직각보다 조금 덜 서 있고(벌어진 각 약 72도), 왼팔꿈치가 살짝 굽어 있습니다. 머리는 어드레스보다 약 33픽셀 오른쪽으로 와 있습니다." data-keep="머리 원 가장자리로 조금 이동" aria-label="정면 04 크게 보기"><img src="cuts/front_04.jpg" alt="정면 04" width="720" height="1280" loading="lazy" /><i>4</i></button>
+<button type="button" class="th cutopen" data-view="front" data-n="5" data-title="정면 05 · 백스윙 탑" data-state="warn" data-judg="샤프트 수평 · 상체 오른쪽 쏠림" data-detail="샤프트가 지면과 거의 나란하게(수평에서 약 18도 위) 넘어가고 백스윙 높이는 과하지 않습니다. 다만 상체와 머리가 어드레스보다 오른쪽으로 약 52픽셀 쏠려 머리가 머리 원 밖으로 조금(약 3픽셀) 벗어나고, 머리도 약 19픽셀 올라갔습니다. 어깨 기울기는 약 9도로 어드레스(약 16도)보다 조금 줄었습니다." data-keep="상체·머리 오른쪽 쏠림 (약 52픽셀)" aria-label="정면 05 크게 보기"><img src="cuts/front_05.jpg" alt="정면 05" width="720" height="1280" loading="lazy" /><i>5</i></button>
+<button type="button" class="th cutopen" data-view="front" data-n="6" data-title="정면 06 · 다운스윙 전환" data-state="warn" data-judg="손이 먼저 내려옴 · 하체는 제자리" data-detail="손이 내려오기 시작했는데 골반과 무릎은 아직 어드레스 자리에 그대로입니다(골반 중심 약 11픽셀 이동). 머리도 아직 어드레스보다 오른쪽에 약 37픽셀 남아 있고, 상체가 선 채로 손이 먼저 내려옵니다. 클럽은 몸 뒤에 가려 보이지 않습니다." data-keep="왼무릎·골반은 제자리" aria-label="정면 06 크게 보기"><img src="cuts/front_06.jpg" alt="정면 06" width="720" height="1280" loading="lazy" /><i>6</i></button>
+<button type="button" class="th cutopen" data-view="front" data-n="7" data-title="정면 07 · 다운스윙 진행 중" data-state="warn" data-judg="어깨 경사 커짐 · 손은 벨트 높이" data-detail="어깨 기울기가 어드레스(약 16도)보다 커져 약 24도가 되고, 골반은 왼쪽으로 약 32픽셀 옮겨 왔습니다. 손은 벨트 높이까지 내려왔고 머리는 어드레스보다 아직 약 14픽셀 오른쪽입니다. 클럽은 흐려 보이지 않습니다." data-keep="손은 벨트 높이 · 머리 아직 오른쪽" aria-label="정면 07 크게 보기"><img src="cuts/front_07.jpg" alt="정면 07" width="720" height="1280" loading="lazy" /><i>7</i></button>
+<button type="button" class="th cutopen" data-view="front" data-n="8" data-title="정면 08 · 임팩트" data-state="warn" data-judg="공 맞음 · 머리 제자리 · 손이 위" data-detail="공이 맞아 사라진 프레임입니다(174컷 공 있음 → 175컷 공 사라짐). 머리는 어드레스 자리로 거의 돌아왔고(약 4픽셀), 공도 맞아 나갔습니다. 다만 손이 어드레스보다 위(약 36픽셀)에서 맞았고, 왼쪽 어깨가 솟아 어깨 경사가 어드레스(약 16도)보다 훨씬 커졌습니다(약 37도)." data-keep="손이 어드레스보다 위 · 어깨 경사 큼" aria-label="정면 08 크게 보기"><img src="cuts/front_08.jpg" alt="정면 08" width="720" height="1280" loading="lazy" /><i>8</i></button>
+<button type="button" class="th cutopen" data-view="front" data-n="9" data-title="정면 09 · 팔로우스루" data-state="warn" data-judg="오른팔 수평 좋음 · 샤프트 눕다" data-detail="오른팔이 지면과 나란히 수평까지 잘 올라왔습니다. 다만 그때 샤프트가 오른팔과 직각이 되지 못하고 위로 조금만 서서 각도가 좁습니다(수평에서 약 24도 위). 머리는 왼쪽(타깃 쪽)으로 약 32픽셀 따라 나왔습니다." data-keep="샤프트가 직각까지 못 서고 눕다" aria-label="정면 09 크게 보기"><img src="cuts/front_09.jpg" alt="정면 09" width="720" height="1280" loading="lazy" /><i>9</i></button>
+<button type="button" class="th cutopen" data-view="front" data-n="10" data-title="정면 10 · 팔로우스루 조금 더" data-state="good" data-judg="팔이 어깨 높이 위로 · 끝까지 휘둘러" data-detail="팔로우에서 팔이 왼쪽 어깨 높이까지 올라오며 끝까지 휘둘러 줍니다. 몸이 왼발 쪽으로 서서 피니시로 이어지고, 머리는 타깃 쪽(왼쪽)으로 약 69픽셀 따라 나왔습니다. 클럽은 흐려 대략의 위치입니다." data-keep="끝까지 휘둘러 마무리로" aria-label="정면 10 크게 보기"><img src="cuts/front_10.jpg" alt="정면 10" width="720" height="1280" loading="lazy" /><i>10</i></button>
+<button type="button" class="th cutopen" data-view="front" data-n="11" data-title="정면 11 · 피니시" data-state="warn" data-judg="가슴이 왼발까지 덜 옴 · 팔꿈치 조금 아래" data-detail="가슴이 타깃 쪽으로 돌아가고 샤프트가 목 뒤로 넘어가 마무리됐습니다. 다만 가슴(어깨 중점 약 421픽셀)이 왼발(약 470픽셀)까지 약 49픽셀 덜 왔고, 왼팔꿈치가 어깨보다 조금 아래(약 14픽셀)에 있습니다. 클럽은 등 뒤로 길게 내려와 있습니다." data-keep="왼팔꿈치가 어깨보다 조금 아래" aria-label="정면 11 크게 보기"><img src="cuts/front_11.jpg" alt="정면 11" width="720" height="1280" loading="lazy" /><i>11</i></button></div>
+  <p class="tl">측면</p>
+  <div class="thumbs"><button type="button" class="th cutopen" data-view="side" data-n="1" data-title="측면 01 · 어드레스" data-state="good" data-judg="척추각·팔 간격 안정 · 왼팔 보임(정상 그립)" data-detail="어드레스 척추선(기울기 약 23도)·목 라인·샤프트 기준선·V자 팔 기준선이 잡혀 있습니다. 머리가 머리 원 안 제자리에 있고, 측면에서 왼팔이 보여 오른팔이 받쳐진 정상 그립입니다. 그립 종류는 정면에서 확인이 필요합니다." data-keep="측면에서 왼팔 보임 — 정상 그립" aria-label="측면 01 크게 보기"><img src="cuts/side_01.jpg" alt="측면 01" width="720" height="1280" loading="lazy" /><i>1</i></button>
+<button type="button" class="th cutopen" data-view="side" data-n="2" data-title="측면 02 · 테이크어웨이 시작" data-state="good" data-judg="손은 기준선 따라 · 척추각 유지" data-detail="손이 몸 뒤로 나가며 클럽이 낮게 길게 빠져 나옵니다. 어드레스의 척추 기울기(약 23도)가 그대로 유지되고 팔과 몸의 간격도 그대로입니다. 손은 어드레스 샤프트 기준선을 따라가고 있습니다. 클럽 헤드는 화면 왼쪽 밖입니다." data-keep="척추각·팔 간격 유지" aria-label="측면 02 크게 보기"><img src="cuts/side_02.jpg" alt="측면 02" width="720" height="1280" loading="lazy" /><i>2</i></button>
+<button type="button" class="th cutopen" data-view="side" data-n="3" data-title="측면 03 · 테이크백 초기" data-state="check" data-judg="헤드가 화면 밖 — 높이 확인 필요" data-detail="손이 벨트 높이 부근을 지나며 샤프트가 세워져 올라갑니다(어드레스 샤프트 각도보다 조금 눕습니다). 클럽 헤드는 화면 왼쪽 밖으로 벗어나 손과 헤드가 같은 높이인지는 이 프레임에서 확인이 필요합니다." data-keep="헤드가 화면 밖 — 높이 확인 필요" aria-label="측면 03 크게 보기"><img src="cuts/side_03.jpg" alt="측면 03" width="720" height="1280" loading="lazy" /><i>3</i></button>
+<button type="button" class="th cutopen" data-view="side" data-n="4" data-title="측면 04 · 백스윙 중간" data-state="warn" data-judg="왼팔 수평 · 샤프트가 아직 덜 섬" data-detail="왼팔이 지면과 거의 나란히 수평이고, 척추 기울기는 어드레스(약 23도)에서 약 20도로 거의 유지됩니다. 다만 샤프트가 왼팔과 직각 쪽까지 서지 못하고 아직 눕니다(벌어진 각 약 38도). 클럽 헤드는 화면 왼쪽 밖이라 위치는 확인이 필요합니다." data-keep="샤프트가 아직 덜 섬 · 헤드는 화면 밖" aria-label="측면 04 크게 보기"><img src="cuts/side_04.jpg" alt="측면 04" width="720" height="1280" loading="lazy" /><i>4</i></button>
+<button type="button" class="th cutopen" data-view="side" data-n="5" data-title="측면 05 · 백스윙 탑" data-state="warn" data-judg="탑에서 상체가 섬 · 머리도 올라감" data-detail="손이 어깨 위로 올라가고 클럽이 머리 뒤로 넘어갑니다. 척추 기울기가 어드레스보다 서고(약 23도 → 약 12도), 머리도 약 16픽셀 올라갑니다(뒤로 약 38픽셀). 백스윙이 커지며 상체가 일어선 상태입니다." data-keep="탑에서 상체가 섬 (약 23도 → 약 12도)" aria-label="측면 05 크게 보기"><img src="cuts/side_05.jpg" alt="측면 05" width="720" height="1280" loading="lazy" /><i>5</i></button>
+<button type="button" class="th cutopen" data-view="side" data-n="6" data-title="측면 06 · 다운스윙 전환" data-state="warn" data-judg="상체 선 채 손이 먼저 내려옴" data-detail="왼무릎·골반의 리드가 보이지 않고 상체가 선 채(척추 기울기 약 16도) 손이 먼저 내려옵니다. 왼발이 아직 그대로 보여 하체 리드가 덜 된 상태입니다." data-keep="왼무릎·골반 리드 덜 됨" aria-label="측면 06 크게 보기"><img src="cuts/side_06.jpg" alt="측면 06" width="720" height="1280" loading="lazy" /><i>6</i></button>
+<button type="button" class="th cutopen" data-view="side" data-n="7" data-title="측면 07 · 다운스윙 진행 중" data-state="warn" data-judg="손은 벨트 높이 · 척추각 조금 선 채" data-detail="손이 벨트 높이까지 내려왔고, 척추 기울기는 약 18도로 어드레스(약 23도)보다 조금 선 상태입니다. 오른발 뒤꿈치는 붙어 있어 좋습니다. 클럽은 흐려 대략의 위치입니다." data-keep="척추 기울기 약 18도 · 오른발 붙음" aria-label="측면 07 크게 보기"><img src="cuts/side_07.jpg" alt="측면 07" width="720" height="1280" loading="lazy" /><i>7</i></button>
+<button type="button" class="th cutopen" data-view="side" data-n="8" data-title="측면 08 · 임팩트" data-state="warn" data-judg="공 맞음 · 오른발 붙음 · 척추각 조금 선 채" data-detail="공이 맞아 사라진 프레임입니다(126컷 공 있음 → 127컷 공 사라짐). 오른발 뒤꿈치는 붙어 있습니다. 척추 기울기는 약 19도로 어드레스(약 23도)에 가까워졌지만 조금 선 상태이고, 머리는 어드레스보다 뒤로 약 14픽셀·아래로 약 14픽셀 내려와 있습니다. 샤프트는 샤프트 기준선과 목 라인 사이로 빠져나갑니다." data-keep="척추 기울기 아직 조금 선 채" aria-label="측면 08 크게 보기"><img src="cuts/side_08.jpg" alt="측면 08" width="720" height="1280" loading="lazy" /><i>8</i></button>
+<button type="button" class="th cutopen" data-view="side" data-n="9" data-title="측면 09 · 팔로우스루" data-state="good" data-judg="팔이 앞으로 뻗어 나감 · 오른발 붙음" data-detail="임팩트 뒤 팔과 클럽이 앞으로 뻗어 나갑니다. 척추 기울기는 약 18도로 유지되고 오른발 뒤꿈치는 아직 붙어 있습니다. 클럽은 흐려 대략의 위치입니다." data-keep="척추각 유지 · 오른발 붙음" aria-label="측면 09 크게 보기"><img src="cuts/side_09.jpg" alt="측면 09" width="720" height="1280" loading="lazy" /><i>9</i></button>
+<button type="button" class="th cutopen" data-view="side" data-n="10" data-title="측면 10 · 팔로우스루 조금 더" data-state="good" data-judg="팔이 어깨 위로 · 오른발 뒤꿈치 들림" data-detail="팔이 어깨 높이 위로 올라오고 오른발 뒤꿈치가 들리기 시작합니다. 척추 기울기는 약 9도로 서서 피니시로 이어집니다. 클럽은 화면 왼쪽 밖으로 올라갔습니다." data-keep="오른발 뒤꿈치 들림" aria-label="측면 10 크게 보기"><img src="cuts/side_10.jpg" alt="측면 10" width="720" height="1280" loading="lazy" /><i>10</i></button>
+<button type="button" class="th cutopen" data-view="side" data-n="11" data-title="측면 11 · 피니시" data-state="good" data-judg="곧게 선 피니시 · 샤프트 목 뒤" data-detail="척추가 곧게 서고(기울기 약 6도) 가슴이 타깃을 향해 마무리됐습니다. 샤프트가 목 뒤로 넘어가 오른쪽 어깨 뒤까지 가 있고, 벨트도 수평입니다." data-keep="샤프트가 목 뒤로 넘어감" aria-label="측면 11 크게 보기"><img src="cuts/side_11.jpg" alt="측면 11" width="720" height="1280" loading="lazy" /><i>11</i></button></div>
+  <p class="small">자세한 판독은 아래 「11컷 상세」에 있습니다.</p>
+</article>
+    
+<article class="card">
+  <div class="kick"><i></i>마무리 1분 스피치</div>
+  <h2>오늘은 세 가지만<br />기억하세요</h2>
+  <p class="quote">어깨 높이 편차를 지켜 양쪽 어깨가 교차하게 움직이기, 백스윙은 반도 안 되게 줄여서 바로 다운스윙으로 이어 주기, 다운스윙에서 왼무릎과 골반이 먼저 왼발 뒤꿈치 쪽으로 빠지기. 다음 레슨 때 한 번 더 볼게요.</p>
+  
+<div class="audio end" aria-label="마무리 1분 스피치 듣기">
+  <button type="button" class="albtn" id="clPlay" aria-label="마무리 스피치 재생"><span class="ico" id="clIco">▶</span><span id="clTxt">마무리 스피치 듣기</span></button>
+  <div class="altrack">
+    <input type="range" id="clSeek" min="0" max="100" value="0" step="0.1" aria-label="듣기 진행 막대" />
+    <span class="altime"><span id="clCur">0:00</span> / <span id="clDur">0:18</span></span>
+  </div>
+  <p class="alhint">오늘 꼭 기억할 것 하나 — 마무리 스피치</p>
+  <audio id="clAudio" src="closing-audio.mp3" preload="metadata"></audio>
+</div>
+</article>
+  </div>
+  <div class="dots" id="dots" aria-hidden="true"></div>
+  <p class="hintdeco">← 옆으로 넘겨 보세요 →</p>
+</div>
+
+<div class="folds">
+<details class="fold" open><summary>진단·처방 전체 — 오늘 영상 분석 그대로</summary><div class="fb">
+
+<h3>오늘 영상에서 읽은 것 — 진단 순서대로</h3>
+<h4>① 어드레스 — 좋아요</h4>
+<p>머리가 머리 원 안에 있고, 오른쪽 어깨가 살짝 낮은 어깨선(약 16도)으로 자연스럽습니다. 몸이 양쪽 벽면 안에 들어와 있고, 발목 폭이 어깨보다 넓은 드라이버 스탠스(발목 사이 약 139픽셀)로 안정적입니다. 측면에서 척추 기울기는 약 23도로 적당히 숙여져 있습니다. 그립 종류는 영상에서 왼손등 관절 수가 또렷하지 않아 확인이 필요합니다.</p>
+<h4>② 백스윙 때 몸의 움직임 — 오른쪽 쏠림과 일어섬</h4>
+<p>테이크어웨이에서 손이 오른발 위를 정확히 지나가고(약 8픽셀 차), 허리 높이에서 클럽 헤드가 손과 같은 높이로 나란히 지나갑니다. 왼팔이 지면과 나란히 오는 자리(수평에서 약 8도 아래)도 좋은데, 샤프트가 왼팔과 직각보다 조금 덜 서 있습니다(벌어진 각 약 72도). 백스윙 탑에서는 샤프트가 지면과 거의 나란해 높이는 과하지 않지만(수평에서 약 18도 위), 상체와 머리가 어드레스보다 오른쪽으로 약 52픽셀 쏠려 머리가 머리 원 밖으로 조금 나가고, 옆에서 척추 기울기가 약 23도에서 약 12도로 서며(약 11도) 머리도 약 16픽셀 올라갑니다.</p>
+<h4>③ 다운스윙 때 몸의 움직임 — 손이 먼저, 하체는 제자리</h4>
+<p>다운스윙 전환에서 손이 먼저 내려오는데 골반과 무릎은 아직 어드레스 자리입니다(골반 중심 약 11픽셀 이동). 상체가 선 채로 내려오고, 임팩트로 가면서 왼쪽 어깨가 위로 솟아 어깨 경사가 어드레스(약 16도)보다 훨씬 커집니다(약 24도 → 약 37도). 임팩트에서 머리는 어드레스 자리로 거의 돌아오지만(약 4픽셀), 손이 어드레스보다 위(약 36픽셀)에서 맞고, 옆에서 척추 기울기는 어드레스(약 23도)보다 조금 선 채(약 19도)입니다.</p>
+<h4>④ 그 결과 나타난 팔·클럽 — 팔로우 샤프트가 눕고 피니시가 덜 참</h4>
+<p>팔로우스루에서 오른팔이 지면과 나란히 수평까지 잘 올라오지만, 그때 샤프트가 오른팔과 직각이 되지 못하고 수평에서 약 24도 위로 조금만 서서 각도가 좁습니다. 피니시에서는 가슴이 왼발까지 약 49픽셀 덜 왔고, 왼팔꿈치가 어깨보다 약 14픽셀 아래에 있습니다. 오른발 뒤꿈치는 팔로우스루까지 바닥에 붙어 있어 좋습니다.</p>
+<h4>⑤ 오늘의 처방</h4>
+<p>어깨 높이 편차를 지켜 양쪽 어깨가 교차하게 움직입니다. 백스윙은 왼쪽 어깨가 눌리듯 내려가고 오른쪽 어깨가 뒤로 물러나듯 올라가고, 다운스윙은 왼쪽 어깨가 뒤로 빠지고 오른쪽 어깨가 앞으로 덤벼지듯 움직여 임팩트에서 왼쪽 어깨가 솟지 않게 합니다. 백스윙은 반도 안 되게(3분의 1) 줄여 왼쪽 어깨가 턱 밑에 살짝 오면 멈추지 말고 바로 다운스윙으로 이어 휘둘러 줍니다. 다운스윙은 왼무릎과 골반이 왼발 뒤꿈치 쪽으로 먼저 빠지며 시작하고 손은 그다음에 따라오게 합니다. 팔로우에서는 오른팔이 지면과 수평일 때 샤프트가 직각으로 서고 오른손등이 위를 보게 합니다. 피니시는 가슴이 왼발 위까지 오고 왼팔꿈치가 어깨 높이에 오게 마무리합니다.</p>
+
+<div class="basebox"><p><b>해수 프로 기본 기준</b> — 어드레스에서 생긴 양쪽 어깨 높이 편차를 그대로 지켜 양쪽 어깨가 교차하게 합니다. 백스윙에서는 왼쪽 어깨가 눌리듯 내려가고 오른쪽 어깨가 뒤로 물러나듯 올라가고, 다운스윙에서는 왼쪽 어깨가 뒤로 빠지고 오른쪽 어깨가 앞으로 덤벼지듯 움직입니다. 그러면 가슴이 왼발을 누르고, 하체가 지면을 꽉 디뎌 힘을 더 잘 쓸 수 있습니다. 백스윙은 반도 안 되게(3분의 1) 하다가 왼쪽 어깨가 턱 밑에 살짝 와서 약간 불편해질라 하면, 멈추지 않고 그 자리에서 바로 다운스윙으로 이어 휘둘러 줍니다. 오늘은 이 세 가지에 테이크백을 더해 집중합니다.</p></div>
+<h4>⑥ 지난 레슨(12/22)과 비교</h4>
+<p>지난 레슨 진단은 "백스윙 상체 쏠림·일어섬 — 다운스윙 하체 선행"이었습니다. 오늘도 같은 흐름입니다. 백스윙 탑에서 머리가 오른쪽으로 쏠리는 정도는 약 52픽셀로 지난번(약 50픽셀)과 비슷하고, 옆에서 상체가 어드레스보다 서는 각은 약 11도로 지난번(약 17도)보다 조금 줄었습니다. 오른발 뒤꿈치는 팔로우스루까지 바닥에 붙어 있어 지난번(팔로우스루에서 들리기 시작)보다 좋아졌습니다. 다만 다운스윙 전환에서 손이 먼저 내려오는 흐름, 임팩트에서 왼쪽 어깨가 솟는 모습, 팔로우에서 샤프트가 눕는 모습은 이어지고 있습니다.</p>
+<p class="note-line fine"><b>진단 순서</b> 어드레스 → 백스윙 때 몸의 움직임 → 다운스윙 때 몸의 움직임 → 그 결과로 나타난 팔·클럽의 움직임 → 오늘의 처방 → 지난 레슨과 비교. 영상 2편을 먼저 분석한 선행 진단서입니다 — 오늘 레슨에서 말씀하신 내용을 주시면 그 말씀에 맞춰 바로 보완합니다.</p>
+
+<h3>어드레스 점검</h3>
+<p>정면에서 머리가 머리 원 안에 있고, 오른어깨가 살짝 낮은 자연스러운 어깨선(약 16도)입니다. 양쪽 벽면 안에 몸이 들어와 있고, 발목 폭이 어깨보다 넓은 드라이버 스탠스(발목 사이 약 139픽셀)로 무게중심도 안정적입니다. 측면에서 머리가 머리 원 안 제자리에 있고, 왼팔이 보여 오른팔이 받쳐진 정상 그립입니다. 척추 기울기는 약 23도로 적당히 숙여져 있습니다. 그립 종류는 정면 영상에서 왼손등 관절 수가 또렷하지 않아 확인이 필요합니다.</p>
+</div></details>
+
+<details class="fold"><summary>스윙 영상 (정면 · 측면) — 오버레이</summary><div class="fb">
+<p class="note-line">흰 점선은 <b>기준(어드레스 자리)</b>, 주황 실선은 <b>지금 자세(어깨·팔·척추)</b>, 호박색 점선은 <b>샤프트</b>입니다.</p>
+<div class="clip2">
+<figure class="shot"><figcaption>정면 (7733)</figcaption>
+<video class="clipvid" id="vidFront" controls playsinline preload="metadata" poster="swing-front-poster.jpg" width="720" height="1280">
+  <source src="swing-front.mp4" type="video/mp4" />
+  영상을 재생할 수 없으면 <a href="swing-front.mp4">정면 영상 파일</a>을 열어 주세요.
+</video>
+<button type="button" class="vidbtn vidopen" data-vid="vidFront" data-title="정면 영상 (7733)">▶ 정면 영상 크게 보기</button>
+</figure>
+<figure class="shot"><figcaption>측면 (7734)</figcaption>
+<video class="clipvid" id="vidSide" controls playsinline preload="metadata" poster="swing-side-poster.jpg" width="720" height="1280">
+  <source src="swing-side.mp4" type="video/mp4" />
+  영상을 재생할 수 없으면 <a href="swing-side.mp4">측면 영상 파일</a>을 열어 주세요.
+</video>
+<button type="button" class="vidbtn vidopen" data-vid="vidSide" data-title="측면 영상 (7734)">▶ 측면 영상 크게 보기</button>
+</figure>
+</div>
+<p class="note-line fine">정면(7733)은 실내 연습장, 측면(7734)은 시뮬레이터에서 촬영되어 <b>서로 다른 샷</b>으로 보고 각도별로 따로 판독했습니다. 정면은 174컷(공이 티 위 마지막)→175컷(공 사라짐), 측면은 126컷(공 있음)→127컷(공 사라짐)이 임팩트입니다.</p>
+</div></details>
+
+<details class="fold"><summary>11컷 상세 — 정면 11 · 측면 11 (사진 누르면 크게)</summary><div class="fb">
+<p class="note-line">사진마다 <b>기준선(있어야 할 자리) + 현재 자세 + 그 사이 편차</b>를 함께 그렸습니다. 사진을 누르면 크게 열리고 판독을 읽을 수 있습니다.</p>
+<a class="sheetlink" href="sheet-side.jpg" target="_blank" rel="noopener"><img src="sheet-side.jpg" alt="측면 11컷 시트 — 사진을 누르면 원본 크기로 열립니다" loading="lazy" /></a>
+<p class="sheetcap">측면 11컷 한 장 시트 (누르면 원본 크기)</p>
+<a class="sheetlink" href="sheet-front.jpg" target="_blank" rel="noopener"><img src="sheet-front.jpg" alt="정면 11컷 시트 — 사진을 누르면 원본 크기로 열립니다" loading="lazy" /></a>
+<p class="sheetcap">정면 11컷 한 장 시트 (누르면 원본 크기)</p>
+<h3>정면 11컷</h3>
+<div class="cutgrid"><figure class="cut"><button type="button" class="cutopen" data-view="front" data-n="1" data-title="정면 01 · 어드레스" data-state="good" data-judg="어드레스 안정 · 그립 확인 필요" data-detail="머리가 머리 원 안에 있고, 오른쪽 어깨가 살짝 낮은 어깨선(약 16도)으로 자연스럽습니다. 몸이 양쪽 벽면 안에 들어와 있고, 발목 폭이 어깨보다 넓은 드라이버 스탠스(발목 사이 약 139픽셀)로 안정적입니다. 무릎은 살짝 굽어 있습니다. 그립은 영상이 멀어 왼손등 관절 수가 또렷하지 않아 확인이 필요합니다." data-keep="그립은 영상 확인 필요" aria-label="정면 01 · 어드레스 크게 보기"><span class="no">1</span><img src="cuts/front_01.jpg" alt="정면 01 · 어드레스" width="720" height="1280" loading="lazy" /></button><figcaption>어드레스</figcaption><p class="judg good"><span class="jb">양호</span>어드레스 안정 · 그립 확인 필요</p></figure>
+<figure class="cut"><button type="button" class="cutopen" data-view="front" data-n="2" data-title="정면 02 · 테이크어웨이 시작" data-state="good" data-judg="손은 오른발 위 · 클럽 낮게 출발" data-detail="손이 오른발 위를 지나는 자리입니다(손 중심 약 339픽셀, 오른발목 약 331픽셀 — 약 8픽셀 차). 클럽은 낮게 따라 나와 아직 지면 가까이에 있고(헤드는 흐려 대략의 위치), 머리도 어드레스 자리에서 거의 움직이지 않았습니다(약 9픽셀)." data-keep="머리 제자리 유지" aria-label="정면 02 · 테이크어웨이 시작 크게 보기"><span class="no">2</span><img src="cuts/front_02.jpg" alt="정면 02 · 테이크어웨이 시작" width="720" height="1280" loading="lazy" /></button><figcaption>테이크어웨이 시작</figcaption><p class="judg good"><span class="jb">양호</span>손은 오른발 위 · 클럽 낮게 출발</p></figure>
+<figure class="cut"><button type="button" class="cutopen" data-view="front" data-n="3" data-title="정면 03 · 테이크백 초기" data-state="good" data-judg="허리 높이 · 손·헤드 같은 높이" data-detail="손이 벨트(허리) 높이(약 645픽셀)에 왔고(손 높이 약 643픽셀), 클럽 헤드도 손과 거의 같은 높이(약 18픽셀 아래)로 나란히 지나갑니다. 헤드는 흐려 대략의 위치입니다. 머리는 어드레스보다 약 14픽셀 왼쪽으로 조금 따라 왔습니다." data-keep="헤드는 흐려 대략 위치" aria-label="정면 03 · 테이크백 초기 크게 보기"><span class="no">3</span><img src="cuts/front_03.jpg" alt="정면 03 · 테이크백 초기" width="720" height="1280" loading="lazy" /></button><figcaption>테이크백 초기</figcaption><p class="judg good"><span class="jb">양호</span>허리 높이 · 손·헤드 같은 높이</p></figure>
+<figure class="cut"><button type="button" class="cutopen" data-view="front" data-n="4" data-title="정면 04 · 백스윙 중간" data-state="warn" data-judg="왼팔 수평 · 샤프트 조금 덜 섬" data-detail="왼팔이 지면과 거의 나란히 수평입니다(수평에서 약 8도 아래). 다만 샤프트가 왼팔과 직각보다 조금 덜 서 있고(벌어진 각 약 72도), 왼팔꿈치가 살짝 굽어 있습니다. 머리는 어드레스보다 약 33픽셀 오른쪽으로 와 있습니다." data-keep="머리 원 가장자리로 조금 이동" aria-label="정면 04 · 백스윙 중간 크게 보기"><span class="no">4</span><img src="cuts/front_04.jpg" alt="정면 04 · 백스윙 중간" width="720" height="1280" loading="lazy" /></button><figcaption>백스윙 중간</figcaption><p class="judg warn"><span class="jb">주의</span>왼팔 수평 · 샤프트 조금 덜 섬</p></figure>
+<figure class="cut"><button type="button" class="cutopen" data-view="front" data-n="5" data-title="정면 05 · 백스윙 탑" data-state="warn" data-judg="샤프트 수평 · 상체 오른쪽 쏠림" data-detail="샤프트가 지면과 거의 나란하게(수평에서 약 18도 위) 넘어가고 백스윙 높이는 과하지 않습니다. 다만 상체와 머리가 어드레스보다 오른쪽으로 약 52픽셀 쏠려 머리가 머리 원 밖으로 조금(약 3픽셀) 벗어나고, 머리도 약 19픽셀 올라갔습니다. 어깨 기울기는 약 9도로 어드레스(약 16도)보다 조금 줄었습니다." data-keep="상체·머리 오른쪽 쏠림 (약 52픽셀)" aria-label="정면 05 · 백스윙 탑 크게 보기"><span class="no">5</span><img src="cuts/front_05.jpg" alt="정면 05 · 백스윙 탑" width="720" height="1280" loading="lazy" /></button><figcaption>백스윙 탑</figcaption><p class="judg warn"><span class="jb">주의</span>샤프트 수평 · 상체 오른쪽 쏠림</p></figure>
+<figure class="cut"><button type="button" class="cutopen" data-view="front" data-n="6" data-title="정면 06 · 다운스윙 전환" data-state="warn" data-judg="손이 먼저 내려옴 · 하체는 제자리" data-detail="손이 내려오기 시작했는데 골반과 무릎은 아직 어드레스 자리에 그대로입니다(골반 중심 약 11픽셀 이동). 머리도 아직 어드레스보다 오른쪽에 약 37픽셀 남아 있고, 상체가 선 채로 손이 먼저 내려옵니다. 클럽은 몸 뒤에 가려 보이지 않습니다." data-keep="왼무릎·골반은 제자리" aria-label="정면 06 · 다운스윙 전환 크게 보기"><span class="no">6</span><img src="cuts/front_06.jpg" alt="정면 06 · 다운스윙 전환" width="720" height="1280" loading="lazy" /></button><figcaption>다운스윙 전환</figcaption><p class="judg warn"><span class="jb">주의</span>손이 먼저 내려옴 · 하체는 제자리</p></figure>
+<figure class="cut"><button type="button" class="cutopen" data-view="front" data-n="7" data-title="정면 07 · 다운스윙 진행 중" data-state="warn" data-judg="어깨 경사 커짐 · 손은 벨트 높이" data-detail="어깨 기울기가 어드레스(약 16도)보다 커져 약 24도가 되고, 골반은 왼쪽으로 약 32픽셀 옮겨 왔습니다. 손은 벨트 높이까지 내려왔고 머리는 어드레스보다 아직 약 14픽셀 오른쪽입니다. 클럽은 흐려 보이지 않습니다." data-keep="손은 벨트 높이 · 머리 아직 오른쪽" aria-label="정면 07 · 다운스윙 진행 중 크게 보기"><span class="no">7</span><img src="cuts/front_07.jpg" alt="정면 07 · 다운스윙 진행 중" width="720" height="1280" loading="lazy" /></button><figcaption>다운스윙 진행 중</figcaption><p class="judg warn"><span class="jb">주의</span>어깨 경사 커짐 · 손은 벨트 높이</p></figure>
+<figure class="cut"><button type="button" class="cutopen" data-view="front" data-n="8" data-title="정면 08 · 임팩트" data-state="warn" data-judg="공 맞음 · 머리 제자리 · 손이 위" data-detail="공이 맞아 사라진 프레임입니다(174컷 공 있음 → 175컷 공 사라짐). 머리는 어드레스 자리로 거의 돌아왔고(약 4픽셀), 공도 맞아 나갔습니다. 다만 손이 어드레스보다 위(약 36픽셀)에서 맞았고, 왼쪽 어깨가 솟아 어깨 경사가 어드레스(약 16도)보다 훨씬 커졌습니다(약 37도)." data-keep="손이 어드레스보다 위 · 어깨 경사 큼" aria-label="정면 08 · 임팩트 크게 보기"><span class="no">8</span><img src="cuts/front_08.jpg" alt="정면 08 · 임팩트" width="720" height="1280" loading="lazy" /></button><figcaption>임팩트</figcaption><p class="judg warn"><span class="jb">주의</span>공 맞음 · 머리 제자리 · 손이 위</p></figure>
+<figure class="cut"><button type="button" class="cutopen" data-view="front" data-n="9" data-title="정면 09 · 팔로우스루" data-state="warn" data-judg="오른팔 수평 좋음 · 샤프트 눕다" data-detail="오른팔이 지면과 나란히 수평까지 잘 올라왔습니다. 다만 그때 샤프트가 오른팔과 직각이 되지 못하고 위로 조금만 서서 각도가 좁습니다(수평에서 약 24도 위). 머리는 왼쪽(타깃 쪽)으로 약 32픽셀 따라 나왔습니다." data-keep="샤프트가 직각까지 못 서고 눕다" aria-label="정면 09 · 팔로우스루 크게 보기"><span class="no">9</span><img src="cuts/front_09.jpg" alt="정면 09 · 팔로우스루" width="720" height="1280" loading="lazy" /></button><figcaption>팔로우스루</figcaption><p class="judg warn"><span class="jb">주의</span>오른팔 수평 좋음 · 샤프트 눕다</p></figure>
+<figure class="cut"><button type="button" class="cutopen" data-view="front" data-n="10" data-title="정면 10 · 팔로우스루 조금 더" data-state="good" data-judg="팔이 어깨 높이 위로 · 끝까지 휘둘러" data-detail="팔로우에서 팔이 왼쪽 어깨 높이까지 올라오며 끝까지 휘둘러 줍니다. 몸이 왼발 쪽으로 서서 피니시로 이어지고, 머리는 타깃 쪽(왼쪽)으로 약 69픽셀 따라 나왔습니다. 클럽은 흐려 대략의 위치입니다." data-keep="끝까지 휘둘러 마무리로" aria-label="정면 10 · 팔로우스루 조금 더 크게 보기"><span class="no">10</span><img src="cuts/front_10.jpg" alt="정면 10 · 팔로우스루 조금 더" width="720" height="1280" loading="lazy" /></button><figcaption>팔로우스루 조금 더</figcaption><p class="judg good"><span class="jb">양호</span>팔이 어깨 높이 위로 · 끝까지 휘둘러</p></figure>
+<figure class="cut"><button type="button" class="cutopen" data-view="front" data-n="11" data-title="정면 11 · 피니시" data-state="warn" data-judg="가슴이 왼발까지 덜 옴 · 팔꿈치 조금 아래" data-detail="가슴이 타깃 쪽으로 돌아가고 샤프트가 목 뒤로 넘어가 마무리됐습니다. 다만 가슴(어깨 중점 약 421픽셀)이 왼발(약 470픽셀)까지 약 49픽셀 덜 왔고, 왼팔꿈치가 어깨보다 조금 아래(약 14픽셀)에 있습니다. 클럽은 등 뒤로 길게 내려와 있습니다." data-keep="왼팔꿈치가 어깨보다 조금 아래" aria-label="정면 11 · 피니시 크게 보기"><span class="no">11</span><img src="cuts/front_11.jpg" alt="정면 11 · 피니시" width="720" height="1280" loading="lazy" /></button><figcaption>피니시</figcaption><p class="judg warn"><span class="jb">주의</span>가슴이 왼발까지 덜 옴 · 팔꿈치 조금 아래</p></figure></div>
+<h3>측면 11컷</h3>
+<div class="cutgrid"><figure class="cut"><button type="button" class="cutopen" data-view="side" data-n="1" data-title="측면 01 · 어드레스" data-state="good" data-judg="척추각·팔 간격 안정 · 왼팔 보임(정상 그립)" data-detail="어드레스 척추선(기울기 약 23도)·목 라인·샤프트 기준선·V자 팔 기준선이 잡혀 있습니다. 머리가 머리 원 안 제자리에 있고, 측면에서 왼팔이 보여 오른팔이 받쳐진 정상 그립입니다. 그립 종류는 정면에서 확인이 필요합니다." data-keep="측면에서 왼팔 보임 — 정상 그립" aria-label="측면 01 · 어드레스 크게 보기"><span class="no">1</span><img src="cuts/side_01.jpg" alt="측면 01 · 어드레스" width="720" height="1280" loading="lazy" /></button><figcaption>어드레스</figcaption><p class="judg good"><span class="jb">양호</span>척추각·팔 간격 안정 · 왼팔 보임(정상 그립)</p></figure>
+<figure class="cut"><button type="button" class="cutopen" data-view="side" data-n="2" data-title="측면 02 · 테이크어웨이 시작" data-state="good" data-judg="손은 기준선 따라 · 척추각 유지" data-detail="손이 몸 뒤로 나가며 클럽이 낮게 길게 빠져 나옵니다. 어드레스의 척추 기울기(약 23도)가 그대로 유지되고 팔과 몸의 간격도 그대로입니다. 손은 어드레스 샤프트 기준선을 따라가고 있습니다. 클럽 헤드는 화면 왼쪽 밖입니다." data-keep="척추각·팔 간격 유지" aria-label="측면 02 · 테이크어웨이 시작 크게 보기"><span class="no">2</span><img src="cuts/side_02.jpg" alt="측면 02 · 테이크어웨이 시작" width="720" height="1280" loading="lazy" /></button><figcaption>테이크어웨이 시작</figcaption><p class="judg good"><span class="jb">양호</span>손은 기준선 따라 · 척추각 유지</p></figure>
+<figure class="cut"><button type="button" class="cutopen" data-view="side" data-n="3" data-title="측면 03 · 테이크백 초기" data-state="check" data-judg="헤드가 화면 밖 — 높이 확인 필요" data-detail="손이 벨트 높이 부근을 지나며 샤프트가 세워져 올라갑니다(어드레스 샤프트 각도보다 조금 눕습니다). 클럽 헤드는 화면 왼쪽 밖으로 벗어나 손과 헤드가 같은 높이인지는 이 프레임에서 확인이 필요합니다." data-keep="헤드가 화면 밖 — 높이 확인 필요" aria-label="측면 03 · 테이크백 초기 크게 보기"><span class="no">3</span><img src="cuts/side_03.jpg" alt="측면 03 · 테이크백 초기" width="720" height="1280" loading="lazy" /></button><figcaption>테이크백 초기</figcaption><p class="judg check"><span class="jb">확인 필요</span>헤드가 화면 밖 — 높이 확인 필요</p></figure>
+<figure class="cut"><button type="button" class="cutopen" data-view="side" data-n="4" data-title="측면 04 · 백스윙 중간" data-state="warn" data-judg="왼팔 수평 · 샤프트가 아직 덜 섬" data-detail="왼팔이 지면과 거의 나란히 수평이고, 척추 기울기는 어드레스(약 23도)에서 약 20도로 거의 유지됩니다. 다만 샤프트가 왼팔과 직각 쪽까지 서지 못하고 아직 눕니다(벌어진 각 약 38도). 클럽 헤드는 화면 왼쪽 밖이라 위치는 확인이 필요합니다." data-keep="샤프트가 아직 덜 섬 · 헤드는 화면 밖" aria-label="측면 04 · 백스윙 중간 크게 보기"><span class="no">4</span><img src="cuts/side_04.jpg" alt="측면 04 · 백스윙 중간" width="720" height="1280" loading="lazy" /></button><figcaption>백스윙 중간</figcaption><p class="judg warn"><span class="jb">주의</span>왼팔 수평 · 샤프트가 아직 덜 섬</p></figure>
+<figure class="cut"><button type="button" class="cutopen" data-view="side" data-n="5" data-title="측면 05 · 백스윙 탑" data-state="warn" data-judg="탑에서 상체가 섬 · 머리도 올라감" data-detail="손이 어깨 위로 올라가고 클럽이 머리 뒤로 넘어갑니다. 척추 기울기가 어드레스보다 서고(약 23도 → 약 12도), 머리도 약 16픽셀 올라갑니다(뒤로 약 38픽셀). 백스윙이 커지며 상체가 일어선 상태입니다." data-keep="탑에서 상체가 섬 (약 23도 → 약 12도)" aria-label="측면 05 · 백스윙 탑 크게 보기"><span class="no">5</span><img src="cuts/side_05.jpg" alt="측면 05 · 백스윙 탑" width="720" height="1280" loading="lazy" /></button><figcaption>백스윙 탑</figcaption><p class="judg warn"><span class="jb">주의</span>탑에서 상체가 섬 · 머리도 올라감</p></figure>
+<figure class="cut"><button type="button" class="cutopen" data-view="side" data-n="6" data-title="측면 06 · 다운스윙 전환" data-state="warn" data-judg="상체 선 채 손이 먼저 내려옴" data-detail="왼무릎·골반의 리드가 보이지 않고 상체가 선 채(척추 기울기 약 16도) 손이 먼저 내려옵니다. 왼발이 아직 그대로 보여 하체 리드가 덜 된 상태입니다." data-keep="왼무릎·골반 리드 덜 됨" aria-label="측면 06 · 다운스윙 전환 크게 보기"><span class="no">6</span><img src="cuts/side_06.jpg" alt="측면 06 · 다운스윙 전환" width="720" height="1280" loading="lazy" /></button><figcaption>다운스윙 전환</figcaption><p class="judg warn"><span class="jb">주의</span>상체 선 채 손이 먼저 내려옴</p></figure>
+<figure class="cut"><button type="button" class="cutopen" data-view="side" data-n="7" data-title="측면 07 · 다운스윙 진행 중" data-state="warn" data-judg="손은 벨트 높이 · 척추각 조금 선 채" data-detail="손이 벨트 높이까지 내려왔고, 척추 기울기는 약 18도로 어드레스(약 23도)보다 조금 선 상태입니다. 오른발 뒤꿈치는 붙어 있어 좋습니다. 클럽은 흐려 대략의 위치입니다." data-keep="척추 기울기 약 18도 · 오른발 붙음" aria-label="측면 07 · 다운스윙 진행 중 크게 보기"><span class="no">7</span><img src="cuts/side_07.jpg" alt="측면 07 · 다운스윙 진행 중" width="720" height="1280" loading="lazy" /></button><figcaption>다운스윙 진행 중</figcaption><p class="judg warn"><span class="jb">주의</span>손은 벨트 높이 · 척추각 조금 선 채</p></figure>
+<figure class="cut"><button type="button" class="cutopen" data-view="side" data-n="8" data-title="측면 08 · 임팩트" data-state="warn" data-judg="공 맞음 · 오른발 붙음 · 척추각 조금 선 채" data-detail="공이 맞아 사라진 프레임입니다(126컷 공 있음 → 127컷 공 사라짐). 오른발 뒤꿈치는 붙어 있습니다. 척추 기울기는 약 19도로 어드레스(약 23도)에 가까워졌지만 조금 선 상태이고, 머리는 어드레스보다 뒤로 약 14픽셀·아래로 약 14픽셀 내려와 있습니다. 샤프트는 샤프트 기준선과 목 라인 사이로 빠져나갑니다." data-keep="척추 기울기 아직 조금 선 채" aria-label="측면 08 · 임팩트 크게 보기"><span class="no">8</span><img src="cuts/side_08.jpg" alt="측면 08 · 임팩트" width="720" height="1280" loading="lazy" /></button><figcaption>임팩트</figcaption><p class="judg warn"><span class="jb">주의</span>공 맞음 · 오른발 붙음 · 척추각 조금 선 채</p></figure>
+<figure class="cut"><button type="button" class="cutopen" data-view="side" data-n="9" data-title="측면 09 · 팔로우스루" data-state="good" data-judg="팔이 앞으로 뻗어 나감 · 오른발 붙음" data-detail="임팩트 뒤 팔과 클럽이 앞으로 뻗어 나갑니다. 척추 기울기는 약 18도로 유지되고 오른발 뒤꿈치는 아직 붙어 있습니다. 클럽은 흐려 대략의 위치입니다." data-keep="척추각 유지 · 오른발 붙음" aria-label="측면 09 · 팔로우스루 크게 보기"><span class="no">9</span><img src="cuts/side_09.jpg" alt="측면 09 · 팔로우스루" width="720" height="1280" loading="lazy" /></button><figcaption>팔로우스루</figcaption><p class="judg good"><span class="jb">양호</span>팔이 앞으로 뻗어 나감 · 오른발 붙음</p></figure>
+<figure class="cut"><button type="button" class="cutopen" data-view="side" data-n="10" data-title="측면 10 · 팔로우스루 조금 더" data-state="good" data-judg="팔이 어깨 위로 · 오른발 뒤꿈치 들림" data-detail="팔이 어깨 높이 위로 올라오고 오른발 뒤꿈치가 들리기 시작합니다. 척추 기울기는 약 9도로 서서 피니시로 이어집니다. 클럽은 화면 왼쪽 밖으로 올라갔습니다." data-keep="오른발 뒤꿈치 들림" aria-label="측면 10 · 팔로우스루 조금 더 크게 보기"><span class="no">10</span><img src="cuts/side_10.jpg" alt="측면 10 · 팔로우스루 조금 더" width="720" height="1280" loading="lazy" /></button><figcaption>팔로우스루 조금 더</figcaption><p class="judg good"><span class="jb">양호</span>팔이 어깨 위로 · 오른발 뒤꿈치 들림</p></figure>
+<figure class="cut"><button type="button" class="cutopen" data-view="side" data-n="11" data-title="측면 11 · 피니시" data-state="good" data-judg="곧게 선 피니시 · 샤프트 목 뒤" data-detail="척추가 곧게 서고(기울기 약 6도) 가슴이 타깃을 향해 마무리됐습니다. 샤프트가 목 뒤로 넘어가 오른쪽 어깨 뒤까지 가 있고, 벨트도 수평입니다." data-keep="샤프트가 목 뒤로 넘어감" aria-label="측면 11 · 피니시 크게 보기"><span class="no">11</span><img src="cuts/side_11.jpg" alt="측면 11 · 피니시" width="720" height="1280" loading="lazy" /></button><figcaption>피니시</figcaption><p class="judg good"><span class="jb">양호</span>곧게 선 피니시 · 샤프트 목 뒤</p></figure></div>
+<p class="note-line fine"><b>참고</b> 정면 02·03·07·09·10과 측면 02·04·07·09·10은 클럽 헤드가 흐리거나 화면 밖, 몸 뒤로 가려 대략의 위치로 표시했습니다. 측면 03은 헤드가 화면 밖이라 손·헤드 높이를 확인할 수 없어 「확인 필요」로 두었습니다. 확인되지 않은 것은 추측으로 “양호”라 쓰지 않고 그대로 밝혔습니다.</p>
+</div></details>
+
+<details class="fold"><summary>어드레스 자세히 보기</summary><div class="fb">
+<div class="dl"><span class="dlk">그립</span><span class="dlv">정면 영상에서 왼손 손등 관절 수가 또렷하지 않아 <b>확인 필요</b>. 측면에서 왼팔이 보여 오른팔이 받쳐진 정상 그립입니다.</span></div>
+<div class="dl"><span class="dlk">스탠스</span><span class="dlv">발목 폭이 어깨보다 넓은 드라이버 스탠스(발목 사이 약 139픽셀)로 안정적입니다.</span></div>
+<div class="dl"><span class="dlk">무게중심</span><span class="dlv">골반이 양 발목 사이에 고르게 놓여 있습니다(왼쪽 6 · 오른쪽 4 기준).</span></div>
+<div class="dl"><span class="dlk">양쪽 어깨</span><span class="dlv">오른어깨가 살짝 낮은 어깨선(약 16도)입니다. 이 높이 편차를 스윙 내내 지켜 양쪽 어깨가 교차해야 합니다.</span></div>
+<div class="dl"><span class="dlk">무릎</span><span class="dlv">살짝 굽어 있는 안정적인 무릎입니다.</span></div>
+<div class="dl"><span class="dlk">팔·몸 간격</span><span class="dlv">어드레스의 팔과 몸의 간격, 팔이 늘어진 각도가 좋습니다. 테이크백에서 손이 오른발 위를 지날 때까지 지금처럼 몸 밖으로 나가게 해 주세요.</span></div>
+<div class="dl"><span class="dlk">척추각</span><span class="dlv">측면에서 상체가 적당히 숙여진 안정적인 척추각입니다(약 23도). 백스윙에서 이 각이 서지 않고 지켜지는 것이 숙제입니다.</span></div>
+<div class="dl"><span class="dlk">머리</span><span class="dlv">어드레스 머리 크기에 맞춘 머리 원을 모든 컷에 그대로 깔아 두었습니다. 스윙 내내 이 원 안의 자리를 지키는 것이 목표입니다.</span></div>
+<div class="dl"><span class="dlk">샤프트</span><span class="dlv">측면에서 채가 공 뒤에 자연스럽게 기울어져 있고, 목 라인은 턱이 아니라 어깨 위 옷에 보이는 목선에서 만납니다. 스윙 궤도는 샤프트 기준선과 목 라인 사이(게이트)를 타고 오르내려야 합니다.</span></div>
+<div class="vids"><a class="vbtn" href="https://www.youtube.com/watch?v=T9HR0ZlZTKA" target="_blank" rel="noopener">▶ 이것만큼은 꼭 지켜라 — 오른어깨, 팔꿈치 위치, 그립 위치 <em>5:25</em></a>
+<a class="vbtn" href="https://www.youtube.com/watch?v=gph7-zr-Y_c" target="_blank" rel="noopener">▶ 어드레스 때 오른팔의 각도가 백스윙 길을 정합니다 <small>해수골프스쿨 · 숏츠</small></a></div>
+<p class="note-line fine"><b>참고</b> 영상은 주제가 비슷한 것을 골라 연결한 것이라, 레슨에서 말씀드린 내용과 세부 설명이 조금 다를 수 있습니다.</p>
+</div></details>
+
+<details class="fold"><summary>스윙 구간 체크 자세히 보기 · 유튜브 영상</summary><div class="fb">
+<h3>정면</h3>
+<p class="note-line">01 어드레스(양호 — 어드레스 안정 · 그립 확인 필요) · 02 테이크어웨이 시작(양호 — 손은 오른발 위 · 클럽 낮게 출발) · 03 테이크백 초기(양호 — 허리 높이 · 손·헤드 같은 높이) · 04 백스윙 중간(주의 — 왼팔 수평 · 샤프트 조금 덜 섬) · 05 백스윙 탑(주의 — 샤프트 수평 · 상체 오른쪽 쏠림) · 06 다운스윙 전환(주의 — 손이 먼저 내려옴 · 하체는 제자리) · 07 다운스윙 진행 중(주의 — 어깨 경사 커짐 · 손은 벨트 높이) · 08 임팩트(주의 — 공 맞음 · 머리 제자리 · 손이 위) · 09 팔로우스루(주의 — 오른팔 수평 좋음 · 샤프트 눕다) · 10 팔로우스루 조금 더(양호 — 팔이 어깨 높이 위로 · 끝까지 휘둘러) · 11 피니시(주의 — 가슴이 왼발까지 덜 옴 · 팔꿈치 조금 아래)</p>
+<h3>측면</h3>
+<p class="note-line">01 어드레스(양호 — 척추각·팔 간격 안정 · 왼팔 보임(정상 그립)) · 02 테이크어웨이 시작(양호 — 손은 기준선 따라 · 척추각 유지) · 03 테이크백 초기(확인 필요 — 헤드가 화면 밖 — 높이 확인 필요) · 04 백스윙 중간(주의 — 왼팔 수평 · 샤프트가 아직 덜 섬) · 05 백스윙 탑(주의 — 탑에서 상체가 섬 · 머리도 올라감) · 06 다운스윙 전환(주의 — 상체 선 채 손이 먼저 내려옴) · 07 다운스윙 진행 중(주의 — 손은 벨트 높이 · 척추각 조금 선 채) · 08 임팩트(주의 — 공 맞음 · 오른발 붙음 · 척추각 조금 선 채) · 09 팔로우스루(양호 — 팔이 앞으로 뻗어 나감 · 오른발 붙음) · 10 팔로우스루 조금 더(양호 — 팔이 어깨 위로 · 오른발 뒤꿈치 들림) · 11 피니시(양호 — 곧게 선 피니시 · 샤프트 목 뒤)</p>
+<p class="note-line">정면은 정면 영상에서만 보이는 항목(머리 원·양쪽 벽면·어깨선·왼팔·오른팔·샤프트·왼발 위)으로, 측면은 측면 영상에서만 보이는 항목(어드레스 척추선·지금 척추선·V자 팔 기준선·샤프트 기준선·목 라인·게이트·머리 원)으로 판정했습니다. 두 영상은 서로 다른 샷으로 보고 각도별 판정을 합쳐 원인을 읽었습니다.</p>
+<div class="vids"><a class="vbtn" href="https://www.youtube.com/watch?v=XaNRiFNRGhw" target="_blank" rel="noopener">▶ 따라해서 배우는 다운스윙과 임팩트 01편 <em>11:00</em></a>
+<a class="vbtn" href="https://www.youtube.com/watch?v=jw8jESvXsps" target="_blank" rel="noopener">▶ 따라해서 배우는 팔로우 &amp; 피니시 01편</a>
+<a class="vbtn" href="https://www.youtube.com/watch?v=oyIjBujaJ6A" target="_blank" rel="noopener">▶ 오른팔은 이렇게 쓰는 겁니다 <small>해수골프스쿨 · 숏츠</small></a>
+<a class="vbtn" href="https://www.youtube.com/watch?v=NTUDYZMsWKc" target="_blank" rel="noopener">▶ 스쿠핑 이렇게 교정해야 한다 <small>해수골프스쿨 · 숏츠</small></a></div>
+<p class="note-line fine"><b>참고</b> 영상은 주제가 비슷한 것을 골라 연결한 것이라, 레슨에서 말씀드린 내용과 세부 설명이 조금 다를 수 있습니다.</p>
+</div></details>
+
+<details class="fold"><summary>처방 자세히 보기 · 동작 하나씩</summary><div class="fb">
+<h3>① 어깨 높이 편차를 지켜 양쪽 어깨 교차</h3>
+<p>어드레스에서 생긴 양쪽 어깨 높이 편차를 그대로 지킵니다. 백스윙에서는 왼쪽 어깨가 눌리듯 내려가고 오른쪽 어깨가 뒤로 물러나듯 올라가고, 다운스윙에서는 왼쪽 어깨가 뒤로 빠지고 오른쪽 어깨가 앞으로 덤벼지듯 움직입니다. 그러면 가슴이 왼발을 누르고 왼쪽 어깨가 위로 솟지 않습니다.</p>
+<h3>② 백스윙은 반도 안 되게(3분의 1) — 멈추지 않고 바로 다운스윙</h3>
+<p>백스윙은 반도 안 되게, 왼쪽 어깨가 턱 밑에 살짝 와서 조금 불편해질라 하면 멈추지 말고 그 자리에서 바로 다운스윙으로 이어 휘둘러 줍니다. 하프 스윙 느낌으로요. 백스윙이 커지면 몸과 머리가 오른쪽으로 쏠리고 클럽이 목 뒤로 넘어갑니다.</p>
+<h3>③ 다운스윙은 왼무릎·골반이 왼발 뒤꿈치 쪽으로 먼저 — 손은 그다음에</h3>
+<p>다운스윙 전환에서 왼무릎과 골반이 왼발 뒤꿈치 쪽으로 먼저 빠지며 시작하고, 손은 그다음에 따라오게 합니다. 왼무릎·골반이 먼저 움직이면 상체가 선 채로 손만 내려오는 모습이 줄고, 임팩트에서 왼쪽 어깨가 솟지 않습니다.</p>
+<h3>④ 팔로우는 오른팔이 수평일 때 샤프트가 직각 — 오른손등이 위로</h3>
+<p>팔로우에서 오른팔이 지면과 수평이 될 때 샤프트가 오른팔과 직각으로 서게 하고, 오른손등이 위를 보게 합니다. 왼쪽은 막아 두고 오른쪽 어깨가 턱을 치고 왼발까지 들어가는 감각은 지난 레슨 그대로 이어 갑니다.</p>
+<h3>⑤ 피니시는 가슴이 왼발 위까지 — 왼팔꿈치를 어깨 높이로</h3>
+<p>피니시에서 가슴이 왼발 위까지 오고 왼팔꿈치가 어깨 높이에 오게 마무리합니다. 끝까지 휘둘러 주면 샤프트가 목 뒤로 넘어가고 벨트가 수평으로 섭니다.</p>
+<h3>몸의 기억력 — 이렇게 연습하세요</h3>
+<p>몸은 8초가 지나면 기억이 30%씩 사라지고, 하루가 지나면 오늘 배운 것을 거의 다 잊습니다. 그래서 <b>좋은 빈스윙을 하고 어드레스에서 공을 칠 때까지 10초 전후</b> 안에 공을 칩니다. 공은 <b>3개까지만</b> 치고 3개를 넘기면 네 번째는 안 맞으니, <b>공 3개 → 다시 좋은 빈스윙 → 공 3개</b>로 합니다. 공을 친 뒤에는 오늘 만든 자세를 다시 잡아 <b>6초 이상 지탱</b>하면 근육 기억력이 2배 이상 오릅니다. 그리고 <b>24시간 안에</b> 집에서라도 빈스윙 몇 번 하며 오늘 느낌을 이어 주세요.</p>
+<div class="vids"><a class="vbtn" href="https://www.youtube.com/watch?v=yXsm6UniFgc" target="_blank" rel="noopener">▶ 원포인트 레슨 #79 — 허리가 펴지거나 상체가 뒤로 젖혀질 때 <em>8:23</em></a>
+<a class="vbtn" href="https://www.youtube.com/watch?v=hyFYuf-N608" target="_blank" rel="noopener">▶ 원포인트 레슨 — 하프스윙: 왼쪽 어깨 턱 밑에, 오른쪽 어깨 턱 밑에 <em>8:21</em></a>
+<a class="vbtn" href="https://www.youtube.com/watch?v=xn-8330ZOKo" target="_blank" rel="noopener">▶ 이것만큼은 꼭 지켜라 #05 — 무릎과 골반 앞뒤로 움직여라 <em>6:11</em></a>
+<a class="vbtn" href="https://www.youtube.com/watch?v=WPQgOBXUW9M" target="_blank" rel="noopener">▶ 하프 스윙에서 풀 스윙으로 넘어가면서 한 번 망가지는 이유 <em>13:55</em></a>
+<a class="vbtn" href="https://www.youtube.com/watch?v=nE1l8Ha6Yzs" target="_blank" rel="noopener">▶ 어깨는 이렇게 움직이는 겁니다 <small>해수골프스쿨 · 숏츠</small></a></div>
+<p class="note-line fine"><b>참고</b> 영상은 주제가 비슷한 것을 골라 연결한 것이라, 레슨에서 말씀드린 내용과 세부 설명이 조금 다를 수 있습니다.</p>
+</div></details>
+
+<details class="fold"><summary>참고 — 확인이 필요한 것</summary><div class="fb">
+<p class="note-line"><b>확인 필요</b> · 그립 종류(정면 영상에서 왼손 손등 관절 수가 또렷하지 않음) · 정면 02·03·07·09·10과 측면 02·04·07·09·10은 클럽 헤드가 화면 밖이거나 흘러 대략의 위치 · 측면 03은 클럽 헤드가 화면 밖이라 손·헤드 높이 확인 필요 · 회차 표기는 <b>12/29 (화) 레슨</b>으로만 적었습니다(회원 레슨 관리 앱의 회차 번호는 따로 확인).</p>
+<p class="note-line"><b>선행 분석</b> 이 진단서는 오늘 레슨 영상 2편을 먼저 분석한 선행 진단서입니다. 레슨에서 선생님이 말씀하신 내용을 주시면 그 말씀을 최우선으로 삼아 원인·처방을 다시 쓰고 보완합니다.</p>
+<p class="note-line fine"><b>참고</b> 회원 실명·사진·음성은 회원 레슨 관리 앱(소유자 전용)과 이 비공개 진단서 안에만 있습니다. 이 페이지는 검색에 노출되지 않도록 설정되어 있습니다.</p>
+</div></details>
+</div>
+
+<p class="foot">해수골프스쿨 · 가장 편안하고 쉬운 골프스쿨<br />&ldquo;모든 문제의 80%는 어드레스 때부터 시작된다&rdquo;</p>
+</div>
+
+<div class="modal" id="cutModal" role="dialog" aria-modal="true" aria-label="컷 크게 보기">
+  <div class="modalbox">
+    <button type="button" class="mclose" id="modalClose" aria-label="닫기">✕</button>
+    <div id="modalMedia"></div>
+    <div class="mtitle" id="modalTitle"></div>
+    <p class="judg" id="modalJudg"></p>
+    <div id="modalMemo"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+  function fmt(s){ s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2); }
+  function setupAudio(idBtn, idAudio, idIco, idTxt, idSeek, idCur, idDur, label){
+    var a = document.getElementById(idAudio); if (!a) return;
+    var btn = document.getElementById(idBtn), ico = document.getElementById(idIco), txt = document.getElementById(idTxt);
+    var seek = document.getElementById(idSeek), cur = document.getElementById(idCur), dur = document.getElementById(idDur);
+    function sync(){
+      if (cur) cur.textContent = fmt(a.currentTime);
+      if (a.duration && isFinite(a.duration)) { if (dur) dur.textContent = fmt(a.duration); if (seek) seek.value = String((a.currentTime / a.duration) * 100); }
+      var playing = !a.paused && !a.ended;
+      if (btn) btn.classList.toggle('playing', playing);
+      if (ico) ico.textContent = playing ? '❚❚' : '▶';
+      if (txt) txt.textContent = playing ? '듣는 중 · 누르면 멈춤' : (a.currentTime > 0 && !a.ended ? '이어서 듣기' : label);
+    }
+    if (btn) btn.addEventListener('click', function(){
+      if (a.paused || a.ended) { var pr = a.play(); if (pr && pr.catch) pr.catch(function(){}); }
+      else { a.pause(); }
+    });
+    if (seek) seek.addEventListener('input', function(){
+      if (a.duration && isFinite(a.duration)) a.currentTime = (parseFloat(seek.value) / 100) * a.duration;
+    });
+    ['loadedmetadata','timeupdate','play','pause'].forEach(function(ev){ a.addEventListener(ev, sync); });
+    a.addEventListener('ended', function(){ sync(); if (txt) txt.textContent = '다시 듣기'; });
+    sync();
+  }
+  setupAudio('alPlay', 'alAudio', 'alIco', 'alTxt', 'alSeek', 'alCur', 'alDur', '1분 스피치 듣기');
+  setupAudio('clPlay', 'clAudio', 'clIco', 'clTxt', 'clSeek', 'clCur', 'clDur', '마무리 스피치 듣기');
+
+  var modal = document.getElementById('cutModal'), media = document.getElementById('modalMedia'),
+      mtitle = document.getElementById('modalTitle'), mjudg = document.getElementById('modalJudg'),
+      mmemo = document.getElementById('modalMemo'), closeBtn = document.getElementById('modalClose');
+  function openCut(btn){
+    var view = btn.getAttribute('data-view'), n = parseInt(btn.getAttribute('data-n'), 10);
+    var title = btn.getAttribute('data-title'), state = btn.getAttribute('data-state');
+    var judg = btn.getAttribute('data-judg'), detail = btn.getAttribute('data-detail'), keep = btn.getAttribute('data-keep');
+    var nn = (n < 10 ? '0' + n : String(n));
+    media.innerHTML = '<img src="cuts/' + view + '_' + nn + '.jpg" alt="' + esc(title) + '" width="720" height="1280" />';
+    mtitle.textContent = title;
+    var st = state === 'good' ? '양호' : (state === 'warn' ? '주의' : (state === 'fix' ? '고침' : '확인 필요'));
+    mjudg.className = 'judg ' + state;
+    mjudg.innerHTML = '<span class="jb">' + st + '</span>' + esc(judg);
+    mmemo.innerHTML = (detail ? '<p><b>판독</b>' + esc(detail) + '</p>' : '') + (keep ? '<p class="iss"><b>메모</b>' + esc(keep) + '</p>' : '');
+    modal.classList.add('on'); document.body.style.overflow = 'hidden';
+  }
+  function openVid(btn){
+    var vid = document.getElementById(btn.getAttribute('data-vid')), title = btn.getAttribute('data-title');
+    var poster = vid.getAttribute('poster'), srcs = vid.querySelectorAll('source');
+    var src = srcs.length ? srcs[0].getAttribute('src') : vid.getAttribute('src');
+    media.innerHTML = '<video id="modalVideo" controls playsinline preload="metadata" poster="' + esc(poster) + '"><source src="' + esc(src) + '" type="video/mp4" /></video>';
+    mtitle.textContent = title; mjudg.className = 'judg'; mjudg.innerHTML = ''; mmemo.innerHTML = '';
+    modal.classList.add('on'); document.body.style.overflow = 'hidden';
+  }
+  function closeModal(){ modal.classList.remove('on'); document.body.style.overflow = ''; media.innerHTML = ''; }
+  document.addEventListener('click', function(e){
+    var c = e.target.closest ? e.target.closest('.cutopen') : null;
+    if (c) { openCut(c); return; }
+    var v = e.target.closest ? e.target.closest('.vidopen') : null;
+    if (v) { openVid(v); return; }
+  });
+  if (closeBtn) closeBtn.addEventListener('click', closeModal);
+  if (modal) modal.addEventListener('click', function(e){ if (e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && modal.classList.contains('on')) closeModal(); });
+
+  /* deck dots */
+  var deck = document.getElementById('deck'), dots = document.getElementById('dots');
+  if (deck && dots) {
+    var cards = deck.querySelectorAll('.card');
+    cards.forEach(function(_, i){ var s = document.createElement('span'); dots.appendChild(s); });
+    function mark(){
+      var w = deck.clientWidth, max = deck.scrollWidth - w;
+      var i = max > 0 ? Math.round(deck.scrollLeft / max * (cards.length - 1)) : 0;
+      dots.querySelectorAll('span').forEach(function(s, j){ s.classList.toggle('on', j === i); });
+    }
+    deck.addEventListener('scroll', function(){ window.requestAnimationFrame(mark); });
+    mark();
+  }
+})();
+</script>
+</body></html>
