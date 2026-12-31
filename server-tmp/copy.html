@@ -6,7 +6,7 @@
 <button id="btn" onclick="copy()">복사</button>
 <script>
 var f = new URLSearchParams(location.search).get('f');
-fetch('https://raw.githubusercontent.com/gotn0021-spec/haesoogolf/refs/heads/v1621-server-payload/server-tmp/' + f + '?v=' + (new URLSearchParams(location.search).get('v')||'1'))
+fetch('https://raw.githubusercontent.com/gotn0021-spec/haesoogolf/refs/heads/v1622-server-payload/server-tmp/' + f + '?v=' + (new URLSearchParams(location.search).get('v')||'1'))
  .then(function(r){return r.text();}).then(function(t){ document.getElementById('ta').value=t; document.getElementById('st').textContent='chars ready ' + t.length; });
 function copy(){ var ta=document.getElementById('ta'); ta.focus(); ta.select(); document.execCommand('copy'); document.getElementById('st').textContent='copied ' + ta.value.length; }
 </script>

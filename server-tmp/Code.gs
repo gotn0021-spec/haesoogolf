@@ -1,5 +1,5 @@
 /**
- * 해수골프 v2 클라우드 프록시 — Google Apps Script 웹앱 (Code.gs) · 2026-12-31 v3.0 (1분 스피치 컷별 진단 · 회원 먼저 읽기·기준선 예외·인과)
+ * 해수골프 v2 클라우드 프록시 — Google Apps Script 웹앱 (Code.gs) · 2026-12-31 v3.1 (1분 스피치 회원 메모 앵무새 읽기 제거 → 생각 오류·메커니즘·영상 문제 인과로 열기)
  * ------------------------------------------------------------------
  * 앱(WebView https://localhost) ── POST (Content-Type: text/plain, 몸통 JSON에 token) ──▶ 이 웹앱
  *   1) JSON 파싱 · token 상수시간 비교(Properties APP_TOKEN)
@@ -163,13 +163,14 @@ function doPost(e) {
     if (endpoint === 'tts') return handleTts_(req, apiKey, logCtx, t0);
     var model = prop_('MODEL', MODEL_DEFAULT);
     logCtx.model = model;
-    /* v3.0 (2026-12-31 저녁) — 2.6→v2.6 · 2.7→v2.7 · 2.8→v2.8 · 2.9→v2.9(보관) · 그 밖(3.0)→v3.0(PROMPT_STAGE_B) */
+    /* v3.1 (2026-12-31 밤) — 2.6→v2.6 · 2.7→v2.7 · 2.8→v2.8 · 2.9→v2.9(보관) · 3.0→v3.0(보관) · 그 밖(3.1)·없음→v3.1(PROMPT_STAGE_B) */
     var pvB = String(req.promptV || '');
     var sysPrompt = endpoint === 'cut' ? PROMPT_STAGE_A : (endpoint === 'judge'
       ? (pvB === '2.6' ? PROMPT_STAGE_B_V26
         : pvB === '2.7' ? PROMPT_STAGE_B_V27
         : pvB === '2.8' ? PROMPT_STAGE_B_V28
-        : pvB === '2.9' ? PROMPT_STAGE_B_V29 : PROMPT_STAGE_B)
+        : pvB === '2.9' ? PROMPT_STAGE_B_V29
+        : pvB === '3.0' ? PROMPT_STAGE_B_V30 : PROMPT_STAGE_B)
       : (Number(req.no) === 11 ? PROMPT_REFINE_11 : PROMPT_REFINE_05));
     var body = buildBody_(endpoint, req, sysPrompt, prop_('MEDIA_RESOLUTION', ''));
 
