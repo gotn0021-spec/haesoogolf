@@ -175,14 +175,17 @@ function doPost(e) {
        judge: pvB '3.3' → PROMPT_STAGE_B_V33 · '3.2' → V32 · … · 그 밖 → PROMPT_STAGE_B(v3.1)
        cut: PROMPT_STAGE_A = stageA v2.5 (템포 규칙, 2027-01-02 — 모든 앱 버전 공통) */
     var pvB = String(req.promptV || '');
-    var sysPrompt = endpoint === 'trace' ? (pvB === '3.3' ? PROMPT_TRACE_V2 : PROMPT_TRACE) : (endpoint === 'cut' ? PROMPT_STAGE_A : (endpoint === 'judge'
+    /* v1.6.25 (2027-01-02) — 새 프롬프트(stageA v2.5 · stageB v3.3 · trace v2)는 별도 파일 prompts_v33.gs 에도 들어간다.
+       있으면 그것을 쓰고, 없으면(로컬 시험·옛 배포) prompts.gs 쪽 상수로 내려간다 — typeof 로 안전하게 확인한다. */
+    var HAS_A25 = (typeof PROMPT_STAGE_A_V25 !== 'undefined'), HAS_B33 = (typeof PROMPT_STAGE_B_V33 !== 'undefined'), HAS_TR2 = (typeof PROMPT_TRACE_V2 !== 'undefined');
+    var sysPrompt = endpoint === 'trace' ? ((pvB === '3.3' && HAS_TR2) ? PROMPT_TRACE_V2 : PROMPT_TRACE) : (endpoint === 'cut' ? (HAS_A25 ? PROMPT_STAGE_A_V25 : PROMPT_STAGE_A) : (endpoint === 'judge'
       ? (pvB === '2.6' ? PROMPT_STAGE_B_V26
         : pvB === '2.7' ? PROMPT_STAGE_B_V27
         : pvB === '2.8' ? PROMPT_STAGE_B_V28
         : pvB === '2.9' ? PROMPT_STAGE_B_V29
         : pvB === '3.0' ? PROMPT_STAGE_B_V30
         : pvB === '3.2' ? PROMPT_STAGE_B_V32
-        : pvB === '3.3' ? PROMPT_STAGE_B_V33 : PROMPT_STAGE_B)
+        : pvB === '3.3' ? (HAS_B33 ? PROMPT_STAGE_B_V33 : PROMPT_STAGE_B) : PROMPT_STAGE_B)
       : (Number(req.no) === 11 ? PROMPT_REFINE_11 : PROMPT_REFINE_05)));
     var body = buildBody_(endpoint, req, sysPrompt, prop_('MEDIA_RESOLUTION', ''));
 
