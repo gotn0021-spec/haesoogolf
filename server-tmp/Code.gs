@@ -1,5 +1,5 @@
 /**
- * 해수골프 v2 클라우드 프록시 — Google Apps Script 웹앱 (Code.gs) · 2026-12-31 v3.0 (1분 스피치 컷별 진단 · 회원 먼저 읽기·기준선 예외·인과)
+ * 해수골프 v2 클라우드 프록시 — Google Apps Script 웹앱 (Code.gs) · 2026-12-31 v3.1 (1분 스피치 회원 메모 앵무새 읽기 제거 → 생각 오류·메커니즘·영상 문제 인과로 열기)
  * ------------------------------------------------------------------
  * 앱(WebView https://localhost) ── POST (Content-Type: text/plain, 몸통 JSON에 token) ──▶ 이 웹앱
  *   1) JSON 파싱 · token 상수시간 비교(Properties APP_TOKEN)
@@ -24,6 +24,8 @@
  *   응답 실패  : {ok:false, error:"unauthorized|bad_request|too_large|busy|daily_cap|auth|upstream|config",
  *                 message, retryable}
  *
+ *   요청 trace (v3.2, 2027-01-01): {v:2, endpoint:"trace", token, promptV, view, leftHanded, no:1..11, arm:"left"|"right", frames:[{mime, b64} × 1]}
+ *     → 그 컷 프레임 이미지 1장에서 보이는 팔(어깨·팔꿈치·손목)·샤프트(그립·헤드)·머리 원 좌표(0~1000) {ok:true, stage:"trace", data:{arm, shaft, head}, usage, costKrw}
  *   요청 tts   : {v:3, endpoint:"tts", token, lang:"ko"|"en"|"ja"|"vi"|"th"|"fil", gender:"male"|"female"|null,
  *                 text:"<읽을 원고, 1500자 이하>", kind:"speech"|"outro"(선택, 기록용)}
  *                 · v2.5 (2026-12-28) — 1분 스피치·마무리 스피치를 폰 TTS 대신 Gemini TTS(클라우드)로 읽는다.
@@ -111,7 +113,7 @@ function doPost(e) {
       return jsonOut_({ ok: false, error: 'unauthorized', message: 'token mismatch', retryable: false });
     }
     var endpoint = req.endpoint;
-    if (endpoint !== 'cut' && endpoint !== 'judge' && endpoint !== 'refine' && endpoint !== 'tts') {
+    if (endpoint !== 'cut' && endpoint !== 'judge' && endpoint !== 'refine' && endpoint !== 'tts' && endpoint !== 'trace') {
       return jsonOut_({ ok: false, error: 'bad_request', message: 'bad endpoint', retryable: false });
     }
     logCtx.endpoint = endpoint;
@@ -119,6 +121,10 @@ function doPost(e) {
       logCtx.view = ttsLang_(req.lang);
       logCtx.frames = 0;
       logCtx.pv = 'tts';
+    } else if (endpoint === 'trace') {
+      logCtx.view = String(req.view || '');
+      logCtx.frames = (req.frames && req.frames.length) || 0;
+      logCtx.pv = 'trace';
     } else {
       logCtx.view = String(req.view || '');
       logCtx.frames = (req.frames && req.frames.length) || 0;
@@ -163,14 +169,16 @@ function doPost(e) {
     if (endpoint === 'tts') return handleTts_(req, apiKey, logCtx, t0);
     var model = prop_('MODEL', MODEL_DEFAULT);
     logCtx.model = model;
-    /* v3.0 (2026-12-31 저녁) — 2.6→v2.6 · 2.7→v2.7 · 2.8→v2.8 · 2.9→v2.9(보관) · 그 밖(3.0)→v3.0(PROMPT_STAGE_B) */
+    /* v3.1 (2026-12-31 밤) — 2.6→v2.6 · 2.7→v2.7 · 2.8→v2.8 · 2.9→v2.9(보관) · 3.0→v3.0(보관) · 그 밖(3.1)·없음→v3.1(PROMPT_STAGE_B) */
     var pvB = String(req.promptV || '');
-    var sysPrompt = endpoint === 'cut' ? PROMPT_STAGE_A : (endpoint === 'judge'
+    var sysPrompt = endpoint === 'trace' ? PROMPT_TRACE : (endpoint === 'cut' ? PROMPT_STAGE_A : (endpoint === 'judge'
       ? (pvB === '2.6' ? PROMPT_STAGE_B_V26
         : pvB === '2.7' ? PROMPT_STAGE_B_V27
         : pvB === '2.8' ? PROMPT_STAGE_B_V28
-        : pvB === '2.9' ? PROMPT_STAGE_B_V29 : PROMPT_STAGE_B)
-      : (Number(req.no) === 11 ? PROMPT_REFINE_11 : PROMPT_REFINE_05));
+        : pvB === '2.9' ? PROMPT_STAGE_B_V29
+        : pvB === '3.0' ? PROMPT_STAGE_B_V30
+        : pvB === '3.2' ? PROMPT_STAGE_B_V32 : PROMPT_STAGE_B)
+      : (Number(req.no) === 11 ? PROMPT_REFINE_11 : PROMPT_REFINE_05)));
     var body = buildBody_(endpoint, req, sysPrompt, prop_('MEDIA_RESOLUTION', ''));
 
     var url = 'https://generativelanguage.googleapis.com/v1beta/models/' + encodeURIComponent(model) +
@@ -412,7 +420,7 @@ function historyBlock_(h) {
 function validateReq_(stage, req) {
   if (req.view !== 'side' && req.view !== 'front') return 'bad_view';
   var clip = req.clip;
-  if (!clip || typeof clip !== 'object' || !('t0' in clip) || !('fps' in clip) || !('n' in clip)) return 'bad_clip';
+  if (stage !== 'trace' && (!clip || typeof clip !== 'object' || !('t0' in clip) || !('fps' in clip) || !('n' in clip))) return 'bad_clip';
   var fr = req.frames;
   if (!fr || !fr.length) return 'no_frames';
   if (stage === 'cut') {
@@ -420,6 +428,11 @@ function validateReq_(stage, req) {
     for (var i = 0; i < fr.length; i++) {
       if (!fr[i] || typeof fr[i].b64 !== 'string' || fr[i].b64.length < 16) return 'bad_frame_b64';
     }
+  } else if (stage === 'trace') {
+    /* v3.2 (2027-01-01) — 컷 프레임 1장에서 「보이는」 팔·샤프트·머리 좌표(0~1000)를 받는다 */
+    if (fr.length !== 1) return 'trace_frames_' + fr.length;
+    if (!fr[0] || typeof fr[0].b64 !== 'string' || fr[0].b64.length < 16) return 'bad_frame_b64';
+    if (req.no != null && !(Number(req.no) >= 1 && Number(req.no) <= 11)) return 'trace_bad_no';
   } else if (stage === 'refine') {
     if (req.no !== 5 && req.no !== 11) return 'bad_refine_no';
     if (fr.length < 6 || fr.length > 40) return 'refine_frames_' + fr.length;
@@ -440,7 +453,21 @@ function validateReq_(stage, req) {
 /* ── Gemini 요청 본문 (run_stageA.py / proxy.py 와 같은 모양) ── */
 function buildBody_(stage, req, sysPrompt, mediaResolution) {
   var parts, temp, maxout;
-  if (stage === 'refine') {
+  if (stage === 'trace') {
+    /* v3.2 (2027-01-01) — 골프 스윙 한 프레임에서 보이는 팔(어깨·팔꿈치·손목)·샤프트(그립·헤드)·머리 원 좌표.
+       팔·샤프트 선은 관절 추정으로 짐작하지 않고 이 좌표로만 그린다(프로 지시: 「보이는 대로 선을 그어라」). */
+    var tf = req.frames[0];
+    var noT = (req.no != null) ? ('0' + Number(req.no)).slice(-2) : '--';
+    var vTxt = (req.view === 'front') ? '정면' : '측면';
+    var armTxt = (req.arm === 'left') ? '왼팔' : '오른팔';
+    var hT = '골프 스윙 ' + vTxt + ' 영상의 ' + noT + '번 컷 프레임 이미지 1장이다. 이 한 장 이미지에서 눈에 보이는 것을 찍어라.\n' +
+      '1) 회원의 **' + armTxt + '** — 회원 자신의 ' + (req.arm === 'left' ? '왼' : '오른') + '쪽 팔(정면 영상이면 화면 오른쪽이 회원의 왼쪽이다): 어깨 → 팔꿈치 → 손목(그립 잡은 손) 세 점.\n' +
+      '2) **샤프트** — 그립 → 클럽 헤드 두 점. 이 프레임에서 보이면 찍고, 안 보이면 visible=false 와 reason.\n' +
+      '3) **머리** 원 — center 와 radius(이미지 가로 폭 기준 0~1000).\n' +
+      '좌표는 이미지 기준 정규화 0~1000 정수(x 왼쪽 0→오른쪽 1000, y 위 0→아래 1000). JSON 으로만 답하라.';
+    parts = [{ text: hT }, { inline_data: { mime_type: tf.mime || 'image/jpeg', data: tf.b64 } }];
+    temp = 0.0; maxout = 2048;
+  } else if (stage === 'refine') {
     var rf = req.frames, no = Number(req.no);
     var nm = no === 5 ? '05 백스윙 탑' : '11 피니시';
     var wh = (req.win && req.win.length === 2) ? req.win : [0, 0];
@@ -487,7 +514,7 @@ function buildBody_(stage, req, sysPrompt, mediaResolution) {
       theoryBlock_(req) +
       historyBlock_(req.history) +
       '\n촬영 방향: view=' + req.view + '. 총 ' + jf.length + '장 — 1단계가 고른 11컷의 high 프레임이다.\n' +
-      '[기기 포즈 요약 — 말로 쓴 참고용, 회원 문구에 수치를 쓰지 말 것]\n' + (req.poseSummary || '(없음)') +
+      '[기기 포즈 실측 — 어드레스 기준값과 컷별 변화(참고용, 회원 문구에 수치를 쓰지 말 것; v3.2 부터 실제 측정값)]\n' + (req.poseSummary || '(없음)') +
       '\n[컷 목록 — 회원을 먼저 읽고 생각을 점검한 다음에 본다]\n';
     var cl = [];
     for (var c = 0; c < req.cuts.length; c++) cl.push('cut ' + req.cuts[c].no + ' — frame ' + req.cuts[c].frame + ' t=' + Number(req.cuts[c].t).toFixed(2) + 's');
@@ -501,7 +528,8 @@ function buildBody_(stage, req, sysPrompt, mediaResolution) {
   }
   var gen = { temperature: temp, maxOutputTokens: maxout, responseMimeType: 'application/json' };
   if (THINKING_LEVEL) gen.thinkingConfig = { thinkingLevel: THINKING_LEVEL };
-  if (mediaResolution && stage === 'cut') gen.mediaResolution = 'MEDIA_RESOLUTION_' + String(mediaResolution).toUpperCase();
+  if (stage === 'trace') gen.mediaResolution = 'MEDIA_RESOLUTION_HIGH';
+  else if (mediaResolution && stage === 'cut') gen.mediaResolution = 'MEDIA_RESOLUTION_' + String(mediaResolution).toUpperCase();
   return {
     system_instruction: { parts: [{ text: sysPrompt }] },
     contents: [{ role: 'user', parts: parts }],
